@@ -1,0 +1,1 @@
+(function(){"use strict";self.onmessage=async a=>{const{id:s,blob:t}=a.data;let e;try{e=await createImageBitmap(t),self.postMessage({id:s,image:e},{transfer:[e]})}catch{e?.close(),self.postMessage({id:s})}}})();

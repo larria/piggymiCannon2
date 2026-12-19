@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+test-results/
+playwright-report/
+.workbuddy/
+assets/ft2-audio/
+assets/ft2-bullets/
+assets/ft2-extra/
+assets/ft2-mapdata/
+
+# Local visual reference; never published
+assets/piggymiCannonRefer/
+
+# Blender intermediate frames and Python caches
+tools/valley/film/
+tools/valley/__pycache__/

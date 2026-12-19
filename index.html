@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <script>
+      // iPadOS anchors a translucent web app at the top even when its native
+      // view is shortened. A native status bar puts that clearance above it.
+      if (/iPad/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) {
+        document.querySelector('meta[name="apple-mobile-web-app-status-bar-style"]').content = 'default';
+      }
+    </script>
+    <meta name="apple-mobile-web-app-title" content="咪猪头的疯狂坦克2" />
+    <meta name="description" content="咪猪头的疯狂坦克2：一款有风、有地形、有小猪的回合制炮术游戏。挑战 AI，或与朋友来一场热座对决。" />
+    <link rel="icon" type="image/png" href="/piggymiCannon2/icons/favicon.png" />
+    <link rel="apple-touch-icon" href="/piggymiCannon2/icons/apple-touch-icon.png" />
+    <title>咪猪头的疯狂坦克2 · Mimi's Crazy Tanks 2</title>
+
+    <style>
+      #opening-loading{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:var(--theme-paper,#fff);color:var(--theme-ink,#343432);font-family:system-ui,-apple-system,"PingFang SC",sans-serif;transition:opacity .2s ease;padding:24px;box-sizing:border-box}#opening-loading.opening-finished{opacity:0;pointer-events:none}.opening-card{width:min(380px,100%);text-align:center}.opening-brand{font-size:12px;letter-spacing:1px;color:var(--theme-muted,#585650);margin:0 0 24px}.opening-reunion{position:relative;width:310px;max-width:100%;height:224px;margin:0 auto 15px}.opening-flight{position:absolute;left:50%;top:50%;width:min(140px,46%);height:auto;transform:translate(-50%,-50%);pointer-events:none;--flight-ink:var(--theme-action,#534f46);--flight-paper:var(--theme-paper,#fff);--flight-hills:var(--theme-wash,#eee9dc);--flight-ridge:var(--theme-border,#d6d2c8)}.opening-seat{position:absolute;width:76px;height:76px;padding:5px;display:grid;place-items:center;border:1px dashed var(--theme-border,#d6d2c8);border-radius:50%;background:var(--theme-paper,#fff);color:var(--theme-muted,#585650);appearance:none;cursor:pointer;isolation:isolate}.opening-seat img{display:block;width:64px;height:64px;object-fit:cover;border-radius:50%;visibility:hidden}.opening-seat.ready{border:1px solid var(--seat-ink);box-shadow:0 4px 0 var(--seat-paper);animation:opening-arrive .5s cubic-bezier(.2,.8,.3,1.2) both}.opening-seat.ready img{visibility:visible}.opening-seat.ready:not(.greeting) img{animation:opening-breathe 3.8s ease-in-out infinite}.opening-seat:focus-visible{outline:3px solid var(--theme-action,#534f46);outline-offset:4px}.opening-seat:disabled{cursor:default}.opening-seat:nth-of-type(1){left:15px;top:14px;--seat-ink:#b67b62;--seat-paper:#ead8ce}.opening-seat:nth-of-type(2){right:18px;top:0;--seat-ink:#879967;--seat-paper:#dfe7d1}.opening-seat:nth-of-type(3){left:31px;bottom:6px;--seat-ink:#b57582;--seat-paper:#f0dce1}.opening-seat:nth-of-type(4){right:0;bottom:14px;--seat-ink:#b69a53;--seat-paper:#eae1c8}.opening-seat:nth-of-type(2):not(.greeting) img{animation-delay:-.9s}.opening-seat:nth-of-type(3):not(.greeting) img{animation-delay:-1.8s}.opening-seat:nth-of-type(4):not(.greeting) img{animation-delay:-2.7s}.opening-seat.greeting{z-index:2}.opening-seat.greeting img{animation:opening-wave .45s ease-in-out both}.opening-greeting{position:absolute;left:50%;bottom:calc(100% + 8px);transform:translateX(-50%);padding:7px 10px;white-space:nowrap;background:var(--theme-paper,#fff);border:1px solid var(--theme-border,#d6d2c8);border-radius:9px;color:var(--theme-muted,#585650);font-size:10px;box-shadow:0 2px 8px var(--theme-shadow,#2f2e2610);pointer-events:none}.opening-greeting:empty{display:none}.opening-seat:nth-of-type(1) .opening-greeting{left:10px;transform:none}.opening-seat:nth-of-type(4) .opening-greeting{left:auto;right:0;transform:none}.opening-card h1{font-size:28px;letter-spacing:1px;font-weight:600;margin:8px 0 10px}.opening-note{font-size:12px;color:var(--theme-muted,#585650);line-height:1.8;margin:0 0 24px}.opening-note small{display:block;font-size:10px;color:var(--theme-muted,#585650);margin-top:4px}.opening-actions{height:48px;margin:16px 0 0}.opening-actions button{height:44px;padding:0 22px;border:1px solid var(--theme-border,#d6d2c8);border-radius:10px;background:var(--theme-paper,#fff);color:var(--theme-action,#534f46);font:inherit;font-size:12px;cursor:pointer}.opening-actions button[hidden],.material-progress[hidden]{display:none}.material-progress{text-align:left}.material-progress-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:12px;color:var(--theme-muted,#585650);margin-bottom:10px}.material-progress-value{font-variant-numeric:tabular-nums;color:var(--theme-muted,#585650)}.material-progress-track{height:10px;overflow:hidden;border-radius:5px;border:1px solid var(--theme-border,#d6d2c8);background:var(--theme-wash,#eeeae4)}.material-progress-fill{display:block;height:100%;width:0;background:var(--theme-action,#534f46);border-radius:4px;transition:width .18s linear}.material-progress-track.indeterminate .material-progress-fill{width:28%;animation:opening-drift 1.4s ease-in-out infinite}.material-progress-status{min-height:1.8em;margin:10px 0 0;color:var(--theme-muted,#585650);font-size:12px;line-height:1.8}@keyframes opening-drift{from{transform:translateX(-100%)}to{transform:translateX(370%)}}@keyframes opening-arrive{from{opacity:0;transform:translateY(9px) scale(.87)}to{opacity:1;transform:translateY(0) scale(1)}}@keyframes opening-breathe{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-2px) rotate(1deg)}}@keyframes opening-wave{0%,100%{transform:rotate(0)}30%{transform:rotate(-12deg)}65%{transform:rotate(8deg)}}@media(max-height:500px) and (orientation:landscape){#opening-loading{padding:16px}.opening-card{width:min(660px,100%);display:grid;grid-template-columns:260px minmax(0,1fr);gap:0 24px;align-items:center;text-align:left}.opening-brand{grid-column:2;grid-row:1;margin-bottom:14px}.opening-reunion{grid-column:1;grid-row:1/6;width:250px;height:220px;margin:0}.opening-card h1{grid-column:2;grid-row:2;font-size:25px}.opening-note{grid-column:2;grid-row:3;margin-bottom:16px}.opening-card .material-progress{grid-column:2;grid-row:4}.opening-actions{grid-column:2;grid-row:5;margin-top:10px}.opening-seat:nth-of-type(1){left:0}.opening-seat:nth-of-type(3){left:13px}.opening-seat:nth-of-type(2){right:6px}}@media(prefers-reduced-motion:reduce){.material-progress-fill,#opening-loading,.opening-seat img{transition:none}.material-progress-track.indeterminate .material-progress-fill{animation:none;transform:translateX(100%)}.opening-seat.ready,.opening-seat.ready img,.opening-seat.greeting img{animation:none!important}}
+      html[data-display]:not([data-display=high]) #opening-loading .opening-seat.ready img,
+      html[data-display]:not([data-display=high]) #opening-loading .material-progress-fill,
+      html:is([data-display=low],[data-display=still]) #opening-loading .opening-seat.ready {
+        animation:none!important;
+        transition:none!important;
+      }
+      /* Visible even while the application bundle is arriving. */
+      #opening-loading {
+        background-color:#fcfcf0;
+        background-image:radial-gradient(ellipse at 50% 46%,#fffffa 2%,#fffff7e8 36%,#e0f6ff70 72%,transparent),
+          url("/piggymiCannon2/valley/land-valley.webp"),linear-gradient(#bde6fb,#fff9d9);
+        background-position:center;
+        background-size:cover;
+        color:#163950;
+        overflow:auto;
+      }
+      #opening-loading .opening-brand {
+        color:#23455d;
+        font-weight:800;
+        font-size:14px;
+      }
+      #opening-loading .opening-card h1 {
+        color:#174667;
+        font-family:Rally,"PingFang SC",system-ui,sans-serif;
+        font-weight:900;
+        letter-spacing:.03em;
+        text-shadow:0 2px 0 #fff;
+      }
+      #opening-loading .opening-note,#opening-loading .opening-note small { color:#24475a }
+      #opening-loading .opening-flight {
+        --flight-ink:#1b6387;
+        --flight-paper:#ffbc34;
+        --flight-hills:#bada58;
+        --flight-ridge:#4f9746;
+      }
+      #opening-loading .opening-seat.ready {
+        border:2px solid white;
+        box-shadow:0 3px 0 var(--seat-ink),0 7px 14px #28445429;
+        padding:4px;
+      }
+      #opening-loading .opening-seat:active { scale:.95 }
+      #opening-loading #opening-progress {
+        border-radius:18px;
+        background:#fffffff0;
+        padding:12px 16px;
+        box-shadow:0 4px 14px #15426221;
+      }
+      #opening-loading .material-progress-track { border:0; border-radius:20px; box-shadow:inset 0 2px 4px #40210023; background-color:#f3eada }
+      #opening-loading .material-progress-fill { border-radius:20px; background:linear-gradient(#ffce48 10%,#ff9e1d 50%,#ff781a 52%) }
+      #opening-loading .opening-actions button { background:#fffaf0; border-radius:14px; box-shadow:0 3px 0 #f3ac48 }
+      @media(max-height:500px) {
+        #opening-loading { padding-block:7px }
+        #opening-loading .opening-brand { font-size:12px }
+        #opening-loading #opening-progress { padding:5px 12px }
+        #opening-loading .opening-seat.ready { padding:1px }
+      }
+    </style>
+    <script type="module" crossorigin src="/piggymiCannon2/assets/main-BeS7qmqu.js"></script>
+    <link rel="modulepreload" crossorigin href="/piggymiCannon2/assets/display-DCuUaHx2.js">
+    <link rel="stylesheet" crossorigin href="/piggymiCannon2/assets/main-Dy09Wj-c.css">
+  <link rel="manifest" href="/piggymiCannon2/manifest.webmanifest"></head>
+  <body>
+    <section id="opening-loading" aria-label="游戏加载" aria-busy="true">
+      <div class="opening-card">
+        <p class="opening-brand">咪猪头的疯狂坦克2</p>
+        <div class="opening-reunion" aria-label="四位炮手集合">
+          <svg class="opening-flight" viewBox="0 0 144 104" aria-hidden="true" focusable="false">
+            <path fill="var(--flight-hills)" d="M5 88c19-1 31-12 44-12 10 0 18 6 26 7 16 2 28-18 44-18 9 0 15 5 20 10v13H5Z"/>
+            <path fill="var(--flight-ridge)" d="M5 88c16-2 23-4 32-6 15-4 24-2 34 2 13 5 24 5 36 0 11-4 22-4 32 0v4H5Z"/>
+            <path fill="none" stroke="var(--flight-ink)" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="2 5" opacity=".56" d="M13 77c15-29 38-48 68-52"/>
+            <path fill="none" stroke="var(--flight-ink)" stroke-width="1.3" stroke-linecap="round" opacity=".4" d="M52 54c6-5 11-8 18-11"/>
+            <circle cx="93" cy="26" r="13" fill="var(--flight-ink)"/>
+            <path fill="var(--flight-paper)" opacity=".16" d="M82 27a11 11 0 0 1 17-10c-6 0-11 5-12 13a9 9 0 0 0 1 5 11 11 0 0 1-6-8Z"/>
+            <path fill="none" stroke="var(--flight-paper)" stroke-width="1.7" stroke-linecap="round" opacity=".78" d="M85 25c1-3 3-5 6-6"/>
+            <path fill="#c78447" d="M118 13q1.2 4.8 6 6-4.8 1.2-6 6-1.2-4.8-6-6 4.8-1.2 6-6Z"/>
+          </svg>
+          <button class="opening-seat" disabled aria-label="和咪猪头打个招呼"><img src="/piggymiCannon2/portraits/opening-mimi.webp" width="160" height="160" decoding="async" alt="咪猪头"><span class="opening-greeting" role="status"></span></button>
+          <button class="opening-seat" disabled aria-label="和大猪头打个招呼"><img src="/piggymiCannon2/portraits/opening-dad.webp" width="160" height="160" decoding="async" alt="大猪头"><span class="opening-greeting" role="status"></span></button>
+          <button class="opening-seat" disabled aria-label="和咪外婆打个招呼"><img src="/piggymiCannon2/portraits/opening-fox.webp" width="160" height="160" decoding="async" alt="咪外婆"><span class="opening-greeting" role="status"></span></button>
+          <button class="opening-seat" disabled aria-label="和小黄鱼打个招呼"><img src="/piggymiCannon2/portraits/opening-fish.webp" width="160" height="160" decoding="async" alt="小黄鱼"><span class="opening-greeting" role="status"></span></button>
+        </div>
+        <h1>这就一起出发</h1><p class="opening-note">战场正在准备。<small>点一下头像，和炮手打个招呼。</small></p>
+        <section id="opening-progress" class="material-progress"><div class="material-progress-heading"><span class="material-progress-label">正在准备演习场</span><span class="material-progress-value"></span></div><div class="material-progress-track indeterminate" role="progressbar" aria-label="游戏加载进度" aria-valuemin="0" aria-valuemax="100"><span class="material-progress-fill"></span></div><p class="material-progress-status" role="status"></p></section>
+        <div class="opening-actions"><button id="opening-enter" hidden>先进入游戏</button><button id="opening-retry" hidden>重新加载</button></div>
+      </div>
+    </section>
+    <noscript>请开启 JavaScript 后加载游戏。</noscript>
+    <div id="app" inert></div>
+    <script>window.setTimeout(function(){var el=document.getElementById('opening-retry');if(el&&!window.__openingStarted){el.hidden=false;el.onclick=function(){location.reload()};document.querySelector('#opening-progress .material-progress-status').textContent='加载暂未完成，请联网重试。'}},15000)</script>
+  </body>
+</html>
