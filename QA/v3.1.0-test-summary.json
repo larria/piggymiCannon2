@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "version": "3.1.0",
+  "mechanisms": {
+    "passed": 224,
+    "failed": 0
+  },
+  "chromium": {
+    "uniquePassed": 134,
+    "initialSuitePassed": 117,
+    "repairedOriginalIDs": 11,
+    "repairedRenamedCases": 2,
+    "newItemsAndF5": 3,
+    "newDPR2": 1,
+    "currentFocusedChecksPassed": 24
+  },
+  "webkit": {
+    "passed": 25,
+    "failed": 0
+  },
+  "localProductionOfflinePassed": true,
+  "note": "模拟11寸iPad横屏与DPR2；不冒称实机发热／耗电测量",
+  "liveProductionOfflinePassed": true,
+  "deployment": {
+    "implementationCommit": "aa72366",
+    "pagesCommit": "41b62f3ef63cdf804bc217f541f2f346e5d259f5",
+    "run": 43821054914,
+    "status": "success",
+    "url": "https://larria.github.io/piggymiCannon/"
+  }
+}

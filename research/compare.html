@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <title>动效对照 · 演习场与拜财神</title>
+    <link rel="icon" href="/portraits/opening-mimi.webp" />
+    <link rel="stylesheet" href="./compare.css" />
+    <link rel="stylesheet" href="./reveal.css" />
+  </head>
+  <body>
+    <svg aria-hidden="true" width="0" height="0" style="position:absolute">
+      <defs>
+        <symbol id="both" viewBox="0 0 24 24">
+          <rect x="2" y="4" width="20" height="16" rx="3" />
+          <path d="M12 4v16" />
+        </symbol>
+        <symbol id="fit" viewBox="0 0 24 24">
+          <path d="M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5" />
+          <rect x="7" y="8" width="10" height="8" rx="1.5" />
+        </symbol>
+        <symbol id="phone" viewBox="0 0 24 24">
+          <rect x="5.5" y="2" width="13" height="20" rx="3" />
+          <path d="M11 18.6h2" />
+        </symbol>
+        <symbol id="wide" viewBox="0 0 24 24">
+          <rect x="2" y="4" width="20" height="13" rx="2" />
+          <path d="M9 21h6m-3-4v4" />
+        </symbol>
+        <symbol id="out" viewBox="0 0 24 24">
+          <path d="M14 3h7v7m0-7L10 14M9 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" />
+        </symbol>
+        <symbol id="again" viewBox="0 0 24 24">
+          <path d="M20.5 11A8.5 8.5 0 1 0 19 17M21 3.5v7.8h-7.7" />
+        </symbol>
+        <symbol id="shine" viewBox="0 0 24 24">
+          <path d="M10 3c0 6-2.5 9-8 9 5.5 0 8 3 8 9 0-6 2.5-9 8-9-5.5 0-8-3-8-9Zm9 0v5m-2.5-2.5h5" />
+        </symbol>
+      </defs>
+    </svg>
+    <header>
+      <h1>
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M4 12l12-7 12 7-12 7zM4 18l12 7 12-7M4 23l12 7 12-7" /></svg
+        >动效对照
+      </h1>
+      <nav aria-label="对照项目" class="switch">
+        <button data-project="pair">
+          <svg><use href="#both" /></svg>双项目
+        </button>
+        <button data-project="game">演习场</button>
+        <button data-project="fortune">拜财神</button>
+      </nav>
+      <div class="tools">
+        <a id="artwork" href="./portraits.html" title="对照原头像与立体名片" aria-label="原画细看">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2.5" y="4" width="19" height="16" rx="3" />
+            <path d="M3 16l4-4 4 4 4-6 6 7" />
+            <circle cx="8" cy="9" r="1.2" /></svg
+          ><span>原画细看</span>
+        </a>
+        <div class="switch" role="group" aria-label="预览尺寸">
+          <button data-layout="fit" aria-label="自适应" title="自适应">
+            <svg><use href="#fit" /></svg><span>自适应</span>
+          </button>
+          <button data-layout="phone" aria-label="手机" title="手机 390 × 844">
+            <svg><use href="#phone" /></svg><span>手机</span>
+          </button>
+          <button data-layout="wide" aria-label="桌面" title="桌面 1440 × 900">
+            <svg><use href="#wide" /></svg><span>桌面</span>
+          </button>
+        </div>
+        <button class="icon" id="reload" aria-label="重新加载两边" title="重新加载两边">
+          <svg><use href="#again" /></svg>
+        </button>
+      </div>
+    </header>
+    <div class="narrow switch" role="group" aria-label="选择预览">
+      <button data-focus="a">左屏</button>
+      <button data-focus="b">右屏</button>
+    </div>
+    <main id="desk" aria-label="互动预览"></main>
+    <footer>
+      <span id="tip"></span>
+      <div class="actions">
+        <button id="light" hidden aria-pressed="false">同步追光</button>
+        <button id="reveal" hidden aria-pressed="false">滑动对比</button>
+        <button id="swap" hidden>一起换角色</button>
+        <button id="tone" hidden>换光线</button>
+        <button id="bow" hidden>演示三拜</button>
+        <button id="hello">
+          <svg><use href="#shine" /></svg>一起打招呼
+        </button>
+      </div>
+    </footer>
+    <template id="pane">
+      <section>
+        <div class="info">
+          <h2></h2>
+          <output aria-live="polite"></output>
+          <span class="resolution"></span>
+          <label
+            ><span>首选</span>
+            <select>
+              <option value="auto">自动</option>
+              <option value="webgpu">WebGPU</option>
+              <option value="webgl2">WebGL 2</option>
+              <option value="canvas">Canvas 2D</option>
+            </select>
+          </label>
+          <a class="icon" target="_blank" rel="noopener noreferrer" title="在新标签页单独打开"
+            ><svg><use href="#out" /></svg
+          ></a>
+        </div>
+        <div class="surface">
+          <div class="problem" hidden>
+            <strong>预览尚未就绪</strong>
+            <p></p>
+            <button>重新连接</button>
+          </div>
+        </div>
+      </section>
+    </template>
+    <noscript>请开启 JavaScript 以运行本机预览。</noscript>
+    <script type="module" src="./compare.js"></script>
+  </body>
+</html>

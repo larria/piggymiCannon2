@@ -1,0 +1,762 @@
+{
+  "date": "2026-12-19",
+  "scene": "演习场追光",
+  "methodFile": "scripts/check-portrait-light.mjs",
+  "host": "Mac with Apple M4, 16 GB, macOS 15.7.3",
+  "runs": {
+    "chrome": {
+      "difference": "Per RGB channel absolute difference, 0 to 255. Whole exported portrait including sky. changed12Percent counts pixels with any RGB difference greater than 12.",
+      "method": "Same running browser, real photo button, preset at rest, lossless exported PNG. Hash is SHA-256 of each PNG.",
+      "engine": "159.0.8154.110",
+      "viewport": [
+        1440,
+        900
+      ],
+      "deviceScaleFactor": 1,
+      "samples": [
+        {
+          "light": "dusk",
+          "frame": 31,
+          "angle": 0,
+          "side": 1280,
+          "point": [
+            0.83,
+            0
+          ]
+        },
+        {
+          "light": "day",
+          "frame": 11,
+          "angle": -25,
+          "side": 672,
+          "point": [
+            -0.55,
+            0.85
+          ]
+        },
+        {
+          "light": "moon",
+          "frame": 62,
+          "angle": 38.75,
+          "side": 672,
+          "point": [
+            -0.73,
+            -0.88
+          ]
+        }
+      ],
+      "paths": [
+        {
+          "choice": "webgpu",
+          "actual": "webgpu"
+        },
+        {
+          "choice": "webgl2",
+          "actual": "webgl2"
+        },
+        {
+          "choice": "canvas",
+          "actual": "canvas"
+        }
+      ],
+      "results": [
+        {
+          "role": "mimi",
+          "light": "dusk",
+          "hashes": {
+            "webgpu": "377fda42fb61c2df7bcdb1df6bfdff6946740cb97e22269b15995e272c6196c3",
+            "webgl2": "ce91adf146cc5f3c57fc106b8f0145689b80486fb2c6abbac9d7c0381686851f",
+            "canvas": "899a0b441f68df173077de92c0df77a1442551fcefce53ea063876b50e3e74bb"
+          },
+          "pairs": [
+            {
+              "a": "webgpu",
+              "b": "webgl2",
+              "mean": 0.002,
+              "p95": 0,
+              "p99": 0,
+              "changed12Percent": 0
+            },
+            {
+              "a": "webgpu",
+              "b": "canvas",
+              "mean": 13.3404,
+              "p95": 63,
+              "p99": 102,
+              "changed12Percent": 44.6005
+            },
+            {
+              "a": "webgl2",
+              "b": "canvas",
+              "mean": 13.3404,
+              "p95": 63,
+              "p99": 102,
+              "changed12Percent": 44.6005
+            }
+          ]
+        },
+        {
+          "role": "mimi",
+          "light": "day",
+          "hashes": {
+            "webgpu": "a16bf0597f47c770a81335ca2ffa0a4c24c9e92ed1ef8bee7e5e21270d2d4819",
+            "webgl2": "a16bf0597f47c770a81335ca2ffa0a4c24c9e92ed1ef8bee7e5e21270d2d4819",
+            "canvas": "560fbc08ec46156b9aef901ff3751ea05c76b54d0829a50de96eecb52055100e"
+          },
+          "pairs": [
+            {
+              "a": "webgpu",
+              "b": "webgl2",
+              "mean": 0,
+              "p95": 0,
+              "p99": 0,
+              "changed12Percent": 0
+            },
+            {
+              "a": "webgpu",
+              "b": "canvas",
+              "mean": 10.2615,
+              "p95": 42,
+              "p99": 63,
+              "changed12Percent": 40.491
+            },
+            {
+              "a": "webgl2",
+              "b": "canvas",
+              "mean": 10.2615,
+              "p95": 42,
+              "p99": 63,
+              "changed12Percent": 40.491
+            }
+          ]
+        },
+        {
+          "role": "mimi",
+          "light": "moon",
+          "hashes": {
+            "webgpu": "694070b4068a675f81f9c395d5e7e668ad61d3f4b880af0f62cac2671e51c4b9",
+            "webgl2": "694070b4068a675f81f9c395d5e7e668ad61d3f4b880af0f62cac2671e51c4b9",
+            "canvas": "e24fbf808d4542df491a4f3b84ae4902edb19025c3547b47ddf429bcfb8a8d11"
+          },
+          "pairs": [
+            {
+              "a": "webgpu",
+              "b": "webgl2",
+              "mean": 0,
+              "p95": 0,
+              "p99": 0,
+              "changed12Percent": 0
+            },
+            {
+              "a": "webgpu",
+              "b": "canvas",
+              "mean": 10.6707,
+              "p95": 54,
+              "p99": 91,
+              "changed12Percent": 34.5783
+            },
+            {
+              "a": "webgl2",
+              "b": "canvas",
+              "mean": 10.6707,
+              "p95": 54,
+              "p99": 91,
+              "changed12Percent": 34.5783
+            }
+          ]
+        },
+        {
+          "role": "dad",
+          "light": "dusk",
+          "hashes": {
+            "webgpu": "8a39b1f34d77ad110e2ce832ff9baea85b3aab29b849f437805594cd0a9c13fd",
+            "webgl2": "cb2678b649f3006ab4e31f4b9db016d97aec190dd8c982f54b07d7bd6f543776",
+            "canvas": "191134b3f9185da517876c9c1f1654a5a9087c69300135b003c1be3e7e1ce9c8"
+          },
+          "pairs": [
+            {
+              "a": "webgpu",
+              "b": "webgl2",
+              "mean": 0.0014,
+              "p95": 0,
+              "p99": 0,
+              "changed12Percent": 0
+            },
+            {
+              "a": "webgpu",
+              "b": "canvas",
+              "mean": 11.119,
+              "p95": 54,
+              "p99": 88,
+              "changed12Percent": 41.292
+            },
+            {
+              "a": "webgl2",
+              "b": "canvas",
+              "mean": 11.119,
+              "p95": 54,
+              "p99": 88,
+              "changed12Percent": 41.2916
+            }
+          ]
+        },
+        {
+          "role": "dad",
+          "light": "day",
+          "hashes": {
+            "webgpu": "e1d0563b4366ccaf03119de780bf79c0b8207764f1ba2d4aa832c986eacbeb34",
+            "webgl2": "e1d0563b4366ccaf03119de780bf79c0b8207764f1ba2d4aa832c986eacbeb34",
+            "canvas": "b1d3b433bd082f889fd9a23343023c6c1830ce23ae432e970437d0bd3222c967"
+          },
+          "pairs": [
+            {
+              "a": "webgpu",
+              "b": "webgl2",
+              "mean": 0,
+              "p95": 0,
+              "p99": 0,
+              "changed12Percent": 0
+            },
+            {
+              "a": "webgpu",
+              "b": "canvas",
+              "mean": 10.0419,
+              "p95": 42,
+              "p99": 59,
+              "changed12Percent": 43.3432
+            },
+            {
+              "a": "webgl2",
+              "b": "canvas",
+              "mean": 10.0419,
+              "p95": 42,
+              "p99": 59,
+              "changed12Percent": 43.3432
+            }
+          ]
+        },
+        {
+          "role": "dad",
+          "light": "moon",
+          "hashes": {
+            "webgpu": "62e90dd38c44b96ef19134868de775a9cc3ac9e3f9426a5b4ece55061c0f6d1d",
+            "webgl2": "62e90dd38c44b96ef19134868de775a9cc3ac9e3f9426a5b4ece55061c0f6d1d",
+            "canvas": "0fbb0cc47cb9254f66a29593463cd3417d50cffc43312b677c2390abee8a39db"
+          },
+          "pairs": [
+            {
+              "a": "webgpu",
+              "b": "webgl2",
+              "mean": 0,
+              "p95": 0,
+              "p99": 0,
+              "changed12Percent": 0
+            },
+            {
+              "a": "webgpu",
+              "b": "canvas",
+              "mean": 9.0418,
+              "p95": 50,
+              "p99": 83,
+              "changed12Percent": 29.4674
+            },
+            {
+              "a": "webgl2",
+              "b": "canvas",
+              "mean": 9.0418,
+              "p95": 50,
+              "p99": 83,
+              "changed12Percent": 29.4674
+            }
+          ]
+        },
+        {
+          "role": "fox",
+          "light": "dusk",
+          "hashes": {
+            "webgpu": "6d5b8ec3815ffe98fbe87c74cb225f4e0a0cbc5c60c0b201b1024434a4d58bd9",
+            "webgl2": "4293c875215337dd3122695a738a69b161536a94b62d764ef957f603d9a0fc2d",
+            "canvas": "13adb9c20d06d2ba0356da523d4783b71f79032aa89a2b1eb4ae97c36c2664e9"
+          },
+          "pairs": [
+            {
+              "a": "webgpu",
+              "b": "webgl2",
+              "mean": 0.0016,
+              "p95": 0,
+              "p99": 0,
+              "changed12Percent": 0
+            },
+            {
+              "a": "webgpu",
+              "b": "canvas",
+              "mean": 12.1652,
+              "p95": 55,
+              "p99": 93,
+              "changed12Percent": 45.6096
+            },
+            {
+              "a": "webgl2",
+              "b": "canvas",
+              "mean": 12.1653,
+              "p95": 55,
+              "p99": 93,
+              "changed12Percent": 45.6098
+            }
+          ]
+        },
+        {
+          "role": "fox",
+          "light": "day",
+          "hashes": {
+            "webgpu": "f252d2f74ac6e3f038f070f3fd216b4ee8a05518c14e64a93dd24e286f7d1df6",
+            "webgl2": "f252d2f74ac6e3f038f070f3fd216b4ee8a05518c14e64a93dd24e286f7d1df6",
+            "canvas": "94b433d7af29cdf9b5554b23ddd9d90525d548086143f75f69850841a8251460"
+          },
+          "pairs": [
+            {
+              "a": "webgpu",
+              "b": "webgl2",
+              "mean": 0,
+              "p95": 0,
+              "p99": 0,
+              "changed12Percent": 0
+            },
+            {
+              "a": "webgpu",
+              "b": "canvas",
+              "mean": 11.0264,
+              "p95": 45,
+              "p99": 64,
+              "changed12Percent": 44.6891
+            },
+            {
+              "a": "webgl2",
+              "b": "canvas",
+              "mean": 11.0264,
+              "p95": 45,
+              "p99": 64,
+              "changed12Percent": 44.6891
+            }
+          ]
+        },
+        {
+          "role": "fox",
+          "light": "moon",
+          "hashes": {
+            "webgpu": "0f069178aa1048ead71fcc7c126234ee21cae90e9d0379a2e1199fdd7d025cdc",
+            "webgl2": "0f069178aa1048ead71fcc7c126234ee21cae90e9d0379a2e1199fdd7d025cdc",
+            "canvas": "aaa84d1546dda9e9ade63b96d7e083e89902d8544a41b728bf4fcfecc0a53bcb"
+          },
+          "pairs": [
+            {
+              "a": "webgpu",
+              "b": "webgl2",
+              "mean": 0,
+              "p95": 0,
+              "p99": 0,
+              "changed12Percent": 0
+            },
+            {
+              "a": "webgpu",
+              "b": "canvas",
+              "mean": 11.1131,
+              "p95": 60,
+              "p99": 93,
+              "changed12Percent": 31.938
+            },
+            {
+              "a": "webgl2",
+              "b": "canvas",
+              "mean": 11.1131,
+              "p95": 60,
+              "p99": 93,
+              "changed12Percent": 31.938
+            }
+          ]
+        },
+        {
+          "role": "fish",
+          "light": "dusk",
+          "hashes": {
+            "webgpu": "a7e369e37b65229a9fdd38cb9aa9baa110a652339300a6b4c663b4cf873e778a",
+            "webgl2": "d287a72a0a175375548041e16b2d2ac341be9344b484bd970dbdcd45bc36681b",
+            "canvas": "82e5a6394f73f57d13f02028a94810eebda181c45e8606ef170b15e2aa2fa2db"
+          },
+          "pairs": [
+            {
+              "a": "webgpu",
+              "b": "webgl2",
+              "mean": 0.0017,
+              "p95": 0,
+              "p99": 0,
+              "changed12Percent": 0
+            },
+            {
+              "a": "webgpu",
+              "b": "canvas",
+              "mean": 10.6785,
+              "p95": 54,
+              "p99": 97,
+              "changed12Percent": 40.0406
+            },
+            {
+              "a": "webgl2",
+              "b": "canvas",
+              "mean": 10.6785,
+              "p95": 54,
+              "p99": 97,
+              "changed12Percent": 40.0405
+            }
+          ]
+        },
+        {
+          "role": "fish",
+          "light": "day",
+          "hashes": {
+            "webgpu": "ccc9068da239bcb6cb52dd0511adfc1c49e4a7fc20d58d6a317f0133e35d205c",
+            "webgl2": "ccc9068da239bcb6cb52dd0511adfc1c49e4a7fc20d58d6a317f0133e35d205c",
+            "canvas": "d2196f4937429607f6473ce3c887e2f0648f3d3dc5f49a89992afbab977e7b81"
+          },
+          "pairs": [
+            {
+              "a": "webgpu",
+              "b": "webgl2",
+              "mean": 0,
+              "p95": 0,
+              "p99": 0,
+              "changed12Percent": 0
+            },
+            {
+              "a": "webgpu",
+              "b": "canvas",
+              "mean": 9.1679,
+              "p95": 41,
+              "p99": 68,
+              "changed12Percent": 36.1618
+            },
+            {
+              "a": "webgl2",
+              "b": "canvas",
+              "mean": 9.1679,
+              "p95": 41,
+              "p99": 68,
+              "changed12Percent": 36.1618
+            }
+          ]
+        },
+        {
+          "role": "fish",
+          "light": "moon",
+          "hashes": {
+            "webgpu": "3ebcf8551df48032e5ab54eee5dc41f115bf876b176735f5ebad917ec813a93a",
+            "webgl2": "3ebcf8551df48032e5ab54eee5dc41f115bf876b176735f5ebad917ec813a93a",
+            "canvas": "9627bf4cd50e4969509e5447b40d51becf535df31ca31ff4a3e14559f38e922c"
+          },
+          "pairs": [
+            {
+              "a": "webgpu",
+              "b": "webgl2",
+              "mean": 0,
+              "p95": 0,
+              "p99": 0,
+              "changed12Percent": 0
+            },
+            {
+              "a": "webgpu",
+              "b": "canvas",
+              "mean": 8.0858,
+              "p95": 42,
+              "p99": 84,
+              "changed12Percent": 27.9366
+            },
+            {
+              "a": "webgl2",
+              "b": "canvas",
+              "mean": 8.0858,
+              "p95": 42,
+              "p99": 84,
+              "changed12Percent": 27.9366
+            }
+          ]
+        }
+      ],
+      "problems": []
+    },
+    "webkit": {
+      "difference": "Per RGB channel absolute difference, 0 to 255. Whole exported portrait including sky. changed12Percent counts pixels with any RGB difference greater than 12.",
+      "method": "Same running browser, real photo button, preset at rest, lossless exported PNG. Hash is SHA-256 of each PNG.",
+      "engine": "27.2",
+      "viewport": [
+        1440,
+        900
+      ],
+      "deviceScaleFactor": 1,
+      "samples": [
+        {
+          "light": "dusk",
+          "frame": 31,
+          "angle": 0,
+          "side": 1280,
+          "point": [
+            0.83,
+            0
+          ]
+        },
+        {
+          "light": "day",
+          "frame": 11,
+          "angle": -25,
+          "side": 672,
+          "point": [
+            -0.55,
+            0.85
+          ]
+        },
+        {
+          "light": "moon",
+          "frame": 62,
+          "angle": 38.75,
+          "side": 672,
+          "point": [
+            -0.73,
+            -0.88
+          ]
+        }
+      ],
+      "paths": [
+        {
+          "choice": "webgpu",
+          "actual": "webgl2"
+        },
+        {
+          "choice": "webgl2",
+          "actual": "webgl2"
+        },
+        {
+          "choice": "canvas",
+          "actual": "canvas"
+        }
+      ],
+      "results": [
+        {
+          "role": "mimi",
+          "light": "dusk",
+          "hashes": {
+            "webgl2": "5cad6022c5fc1bcf8eed3af8ba40633abd3b81b59ce0e0ed3f9e6ec318fe08d4",
+            "canvas": "6e6607d3d25f391c85751ab7ab11e23e3c1c3c630debbd4b07aff9a33f470ca1"
+          },
+          "pairs": [
+            {
+              "a": "webgl2",
+              "b": "canvas",
+              "mean": 13.3093,
+              "p95": 62,
+              "p99": 99,
+              "changed12Percent": 44.9952
+            }
+          ]
+        },
+        {
+          "role": "mimi",
+          "light": "day",
+          "hashes": {
+            "webgl2": "adfc348fa758d8237ab67c35c6ecd227d7db47b62d8fa02e1c6e6370dec32a81",
+            "canvas": "b02c57fc0a93f8b282386020d3f81ab2ed06ff6723511d2e8317c0918295945d"
+          },
+          "pairs": [
+            {
+              "a": "webgl2",
+              "b": "canvas",
+              "mean": 10.0734,
+              "p95": 42,
+              "p99": 61,
+              "changed12Percent": 40.3119
+            }
+          ]
+        },
+        {
+          "role": "mimi",
+          "light": "moon",
+          "hashes": {
+            "webgl2": "db7bf57760202850bc20da2f08eb3a083b487d8b11790577d99084dee00228da",
+            "canvas": "e5d6fc49a792822376a23f805f7de99be0ba4bb0a5d7da6275803d64806da523"
+          },
+          "pairs": [
+            {
+              "a": "webgl2",
+              "b": "canvas",
+              "mean": 10.67,
+              "p95": 53,
+              "p99": 91,
+              "changed12Percent": 34.5249
+            }
+          ]
+        },
+        {
+          "role": "dad",
+          "light": "dusk",
+          "hashes": {
+            "webgl2": "1e3a9f10e6ae8fdedadf83c9d24aa369a04e45446e96c5f2a5312bf7b741720f",
+            "canvas": "79f1f5fb55d49a7a125f986605268ed67acab1343b7dd65b90f663337b0af602"
+          },
+          "pairs": [
+            {
+              "a": "webgl2",
+              "b": "canvas",
+              "mean": 10.7221,
+              "p95": 53,
+              "p99": 88,
+              "changed12Percent": 41.1249
+            }
+          ]
+        },
+        {
+          "role": "dad",
+          "light": "day",
+          "hashes": {
+            "webgl2": "5584ee097cdac57d0c2cda05dbe59302cf0e0f5e4003756df5c9f7d8563d352f",
+            "canvas": "ac20a193d69ce582a54fbe6c87084638b6bef0dd9b68e60832216fe715af3c05"
+          },
+          "pairs": [
+            {
+              "a": "webgl2",
+              "b": "canvas",
+              "mean": 9.8857,
+              "p95": 40,
+              "p99": 58,
+              "changed12Percent": 43.0033
+            }
+          ]
+        },
+        {
+          "role": "dad",
+          "light": "moon",
+          "hashes": {
+            "webgl2": "9a5b3f23c50b1c7866d66cf31bb46bb84a877bbba80d6b0ba915e49f5a308dd4",
+            "canvas": "66f4f9e82307689d159fd2b65b34debc26b7d302cd2ff70635bca3964a98d1c3"
+          },
+          "pairs": [
+            {
+              "a": "webgl2",
+              "b": "canvas",
+              "mean": 8.8972,
+              "p95": 49,
+              "p99": 81,
+              "changed12Percent": 29.4612
+            }
+          ]
+        },
+        {
+          "role": "fox",
+          "light": "dusk",
+          "hashes": {
+            "webgl2": "e8eba060a21110f805f69d2813cc973a637571de2de3c55d46ab316a5bc62e64",
+            "canvas": "e075259aeab672becbcea8f12912a4fe45cbb3a9463cdf07888a91d272dc76cc"
+          },
+          "pairs": [
+            {
+              "a": "webgl2",
+              "b": "canvas",
+              "mean": 12.1347,
+              "p95": 53,
+              "p99": 92,
+              "changed12Percent": 46.2173
+            }
+          ]
+        },
+        {
+          "role": "fox",
+          "light": "day",
+          "hashes": {
+            "webgl2": "a63f4901f2c2b8ef8e13644a344cded98f2250a9e8a7c1081b6ddcc7c5234737",
+            "canvas": "9b9416e0cb97eaad803323879f1e8e96d26334785f3e39904c2fd0edbee3810b"
+          },
+          "pairs": [
+            {
+              "a": "webgl2",
+              "b": "canvas",
+              "mean": 10.6738,
+              "p95": 44,
+              "p99": 61,
+              "changed12Percent": 42.5646
+            }
+          ]
+        },
+        {
+          "role": "fox",
+          "light": "moon",
+          "hashes": {
+            "webgl2": "3cdb7cf8e577373dd6d9a1c74b9436c2c6aae7d43043fc7aa2fbca48629136e9",
+            "canvas": "047b0a6cf2bc84b2e1347ef991d418eb6946ee817bbe3ce69578e771f2791803"
+          },
+          "pairs": [
+            {
+              "a": "webgl2",
+              "b": "canvas",
+              "mean": 11.06,
+              "p95": 60,
+              "p99": 92,
+              "changed12Percent": 31.9378
+            }
+          ]
+        },
+        {
+          "role": "fish",
+          "light": "dusk",
+          "hashes": {
+            "webgl2": "7019758c20d13cbf360d9b8b9fd3a3e00d201b9f539dbd469906f64481c7b937",
+            "canvas": "2ca2a0ade5598968c4b648d7110a7311ee25e11eade24fe4d2b3c1bb518256b7"
+          },
+          "pairs": [
+            {
+              "a": "webgl2",
+              "b": "canvas",
+              "mean": 10.7732,
+              "p95": 52,
+              "p99": 93,
+              "changed12Percent": 40.6203
+            }
+          ]
+        },
+        {
+          "role": "fish",
+          "light": "day",
+          "hashes": {
+            "webgl2": "20435b2b1af74a4aef0e3d0bb1d5d4307260e22f9bb99619b4ae55bb3d01dcd8",
+            "canvas": "69bf31a6fbde697bc7b2401c36110c90031a42bdc462e27787d7369037a2637e"
+          },
+          "pairs": [
+            {
+              "a": "webgl2",
+              "b": "canvas",
+              "mean": 9.1184,
+              "p95": 41,
+              "p99": 67,
+              "changed12Percent": 36.5279
+            }
+          ]
+        },
+        {
+          "role": "fish",
+          "light": "moon",
+          "hashes": {
+            "webgl2": "03ee35866b862f82262ea5cdb3a40afa86b1edd796dc9908d355cb63d51f04b3",
+            "canvas": "1f8283b790f71532e742d67bb40dc500e9106949e4e11e68537c048335d62bee"
+          },
+          "pairs": [
+            {
+              "a": "webgl2",
+              "b": "canvas",
+              "mean": 7.9975,
+              "p95": 41,
+              "p99": 82,
+              "changed12Percent": 27.8163
+            }
+          ]
+        }
+      ],
+      "problems": []
+    }
+  }
+}

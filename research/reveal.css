@@ -1,0 +1,173 @@
+/* Two equally sized live views in the same grid cell, with their actual
+   backend names kept visible. Only the second surface is clipped. */
+main#desk[data-reveal] {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  gap: 0;
+  padding-top: 0;
+  isolation: isolate;
+}
+body:has(main[data-reveal]) .narrow.switch {
+  display: none !important;
+}
+main#desk[data-reveal] section {
+  display: flex;
+  grid-area: 1/1;
+  width: 100%;
+  max-width: none;
+  justify-self: center;
+}
+main#desk[data-reveal] section:nth-child(2) {
+  pointer-events: none;
+}
+main[data-reveal] .info {
+  width: 50%;
+  min-height: 46px;
+  gap: 10px;
+  justify-content: flex-start;
+}
+main[data-reveal] section:nth-child(2) .info {
+  align-self: flex-end;
+  justify-content: flex-end;
+  pointer-events: auto;
+}
+main[data-reveal] .info label {
+  margin-left: 4px;
+}
+main[data-reveal] .info :is(h2, .resolution, a, label span) {
+  display: none;
+}
+main[data-reveal] .info::before {
+  content: '左';
+  font-size: 12px;
+  color: var(--ink);
+  font-weight: 550;
+}
+main[data-reveal] section:nth-child(2) .info::before {
+  content: '右';
+}
+main[data-reveal] iframe {
+  background: #171a20;
+  box-shadow: none;
+}
+main[data-reveal] .surface {
+  pointer-events: none;
+}
+main[data-reveal] section:first-child .surface {
+  pointer-events: auto;
+}
+#reveal[aria-pressed='true'] {
+  color: #251b05;
+  background: var(--accent);
+}
+.divider {
+  position: absolute;
+  z-index: 2;
+  width: 28px;
+  transform: translateX(-50%);
+  cursor: ew-resize;
+  user-select: none;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+  filter: drop-shadow(0 1px 3px #13130c47);
+}
+.divider {
+  pointer-events: none;
+}
+.divider::after {
+  content: '';
+  position: absolute;
+  inset: min(52px, 30%) 0 0;
+  pointer-events: auto;
+}
+.divider span {
+  pointer-events: auto;
+}
+.divider::before {
+  content: '';
+  position: absolute;
+  width: 2px;
+  inset: 0;
+  margin: auto;
+  background: linear-gradient(transparent, #fffcf0 9%, #fffcf0 91%, transparent);
+  box-shadow: 0 0 1px #15151544;
+}
+.divider span {
+  position: absolute;
+  top: 82%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  background: #fffbed;
+  color: #232331;
+  border: 1px solid #fff;
+  border-radius: 50%;
+}
+.divider span svg {
+  width: 25px;
+  height: 25px;
+  stroke-width: 2;
+}
+.divider:focus-visible {
+  outline: none;
+}
+.divider:is(:active, :hover, :focus-visible) span {
+  background: var(--accent);
+}
+.divider:focus-visible span {
+  outline: 3px solid #124479;
+  outline-offset: 2px;
+}
+.divider.small span {
+  width: 34px;
+  height: 34px;
+  top: 80%;
+}
+@media (max-width: 760px) {
+  main[data-reveal] .info {
+    min-height: 39px;
+    gap: 7px;
+  }
+  main[data-reveal] .info output {
+    font-size: 12px;
+  }
+  main[data-reveal] .info label {
+    margin: 0;
+  }
+  main[data-reveal] .info select {
+    min-width: 82px;
+    font-size: 11px;
+    padding: 0 16px 0 6px;
+    background-position: right 4px center;
+  }
+}
+@media (max-width: 510px), (max-height: 480px) {
+  main[data-reveal] .info label {
+    display: none;
+  }
+  main[data-reveal] .info {
+    min-height: 32px;
+  }
+}
+@media (max-width: 900px) {
+  body:has(main[data-reveal]) #tip {
+    display: none;
+  }
+  body:has(main[data-reveal]) .actions {
+    margin: auto;
+  }
+}
+@media (max-width: 445px) {
+  body:has(main[data-reveal]) .actions {
+    gap: 3px;
+  }
+  body:has(main[data-reveal]) .actions button {
+    font-size: 12px;
+    padding: 0 7px;
+  }
+}

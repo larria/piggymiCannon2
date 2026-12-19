@@ -1,0 +1,5753 @@
+{
+  "date": "2026-12-19",
+  "host": "Apple M4, 16 GB, macOS 15.7.3, Metal 3",
+  "conditions": "Loopback, isolated Playwright pages, external requests and service workers blocked. 390 × 844 DPR 3 emulates a phone viewport on the same Mac.",
+  "units": {
+    "submission": "Median of three 2.6 s windows. rate in calls/s, p95 in ms between calls. WebGPU submit, WebGL 2 drawArraysInstanced, Canvas 2D clearRect.",
+    "atlasAndImages": "Sum of encodedBodySize in bytes for the scene art directory 1.2 s after scene readiness.",
+    "gpu": "Chrome, three groups of 120 draws. Raw ns per render pass (WebGPU) or single instanced draw (WebGL 2). Quantized, different scopes.",
+    "buffer": "Canvas backing size in pixels."
+  },
+  "projects": {
+    "play": {
+      "submission": {
+        "chrome-1440x900@1": {
+          "engine": "159.0.8154.110",
+          "width": 1440,
+          "height": 900,
+          "deviceScaleFactor": 1,
+          "samples": [
+            {
+              "driver": "webgpu",
+              "actual": "webgpu",
+              "buffer": [
+                1440,
+                625
+              ],
+              "atlasAndImages": 1801312,
+              "resources": [
+                [
+                  "land-valley.webp",
+                  51430
+                ],
+                [
+                  "rally.webp",
+                  170600
+                ],
+                [
+                  "boss.webp",
+                  6094
+                ],
+                [
+                  "boxers.webp",
+                  6152
+                ],
+                [
+                  "tools.webp",
+                  6598
+                ],
+                [
+                  "film.webp",
+                  6418
+                ],
+                [
+                  "meadow.webp",
+                  937538
+                ],
+                [
+                  "places.webp",
+                  70424
+                ],
+                [
+                  "players.webp",
+                  546058
+                ]
+              ],
+              "adapter": "metal-3",
+              "measurements": [
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 17.5,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.8,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 17.6,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.7,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 17.4,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.8,
+                    "over50": 0
+                  }
+                }
+              ],
+              "rate": 60,
+              "p95": 17.5,
+              "lost": "webgl2",
+              "glLost": "canvas",
+              "staticDraws": 0,
+              "resumed": "webgpu",
+              "history": [
+                "canvas",
+                "webgpu",
+                "canvas",
+                "webgl2",
+                "canvas",
+                "webgpu"
+              ]
+            },
+            {
+              "driver": "webgl2",
+              "actual": "webgl2",
+              "buffer": [
+                1440,
+                625
+              ],
+              "atlasAndImages": 1801312,
+              "resources": [
+                [
+                  "land-valley.webp",
+                  51430
+                ],
+                [
+                  "rally.webp",
+                  170600
+                ],
+                [
+                  "boss.webp",
+                  6094
+                ],
+                [
+                  "boxers.webp",
+                  6152
+                ],
+                [
+                  "tools.webp",
+                  6598
+                ],
+                [
+                  "film.webp",
+                  6418
+                ],
+                [
+                  "meadow.webp",
+                  937538
+                ],
+                [
+                  "players.webp",
+                  546058
+                ],
+                [
+                  "places.webp",
+                  70424
+                ]
+              ],
+              "measurements": [
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 17.6,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.8,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 17.5,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.7,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 17.4,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.8,
+                    "over50": 0
+                  }
+                }
+              ],
+              "rate": 60,
+              "p95": 17.5,
+              "glLost": "canvas",
+              "history": [
+                "canvas",
+                "webgl2",
+                "canvas"
+              ]
+            },
+            {
+              "driver": "canvas",
+              "actual": "canvas",
+              "buffer": [
+                1440,
+                625
+              ],
+              "atlasAndImages": 1801312,
+              "resources": [
+                [
+                  "land-valley.webp",
+                  51430
+                ],
+                [
+                  "rally.webp",
+                  170600
+                ],
+                [
+                  "boss.webp",
+                  6094
+                ],
+                [
+                  "boxers.webp",
+                  6152
+                ],
+                [
+                  "tools.webp",
+                  6598
+                ],
+                [
+                  "film.webp",
+                  6418
+                ],
+                [
+                  "meadow.webp",
+                  937538
+                ],
+                [
+                  "players.webp",
+                  546058
+                ],
+                [
+                  "places.webp",
+                  70424
+                ]
+              ],
+              "measurements": [
+                {
+                  "submit": {
+                    "count": 79,
+                    "rate": 30,
+                    "p95": 34.2,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.8,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 78,
+                    "rate": 30,
+                    "p95": 34.1,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.7,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 79,
+                    "rate": 30,
+                    "p95": 34.1,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.8,
+                    "over50": 0
+                  }
+                }
+              ],
+              "rate": 30,
+              "p95": 34.1,
+              "history": [
+                "canvas"
+              ]
+            }
+          ],
+          "problems": []
+        },
+        "chrome-390x844@3": {
+          "engine": "159.0.8154.110",
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 3,
+          "samples": [
+            {
+              "driver": "webgpu",
+              "actual": "webgpu",
+              "buffer": [
+                780,
+                1001
+              ],
+              "atlasAndImages": 1316344,
+              "resources": [
+                [
+                  "land-valley.webp",
+                  51430
+                ],
+                [
+                  "rally.webp",
+                  170600
+                ],
+                [
+                  "boss.webp",
+                  6094
+                ],
+                [
+                  "boxers.webp",
+                  6152
+                ],
+                [
+                  "tools.webp",
+                  6598
+                ],
+                [
+                  "film.webp",
+                  6418
+                ],
+                [
+                  "pocket.webp",
+                  452570
+                ],
+                [
+                  "players.webp",
+                  546058
+                ],
+                [
+                  "places.webp",
+                  70424
+                ]
+              ],
+              "adapter": "metal-3",
+              "measurements": [
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 17.5,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.7,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 17.6,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.8,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 17.5,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.8,
+                    "over50": 0
+                  }
+                }
+              ],
+              "rate": 60,
+              "p95": 17.5,
+              "lost": "webgl2",
+              "glLost": "canvas",
+              "staticDraws": 0,
+              "resumed": "webgpu",
+              "history": [
+                "canvas",
+                "webgpu",
+                "canvas",
+                "webgl2",
+                "canvas",
+                "webgpu"
+              ]
+            },
+            {
+              "driver": "webgl2",
+              "actual": "webgl2",
+              "buffer": [
+                780,
+                1001
+              ],
+              "atlasAndImages": 1316344,
+              "resources": [
+                [
+                  "land-valley.webp",
+                  51430
+                ],
+                [
+                  "boss.webp",
+                  6094
+                ],
+                [
+                  "boxers.webp",
+                  6152
+                ],
+                [
+                  "rally.webp",
+                  170600
+                ],
+                [
+                  "tools.webp",
+                  6598
+                ],
+                [
+                  "film.webp",
+                  6418
+                ],
+                [
+                  "pocket.webp",
+                  452570
+                ],
+                [
+                  "players.webp",
+                  546058
+                ],
+                [
+                  "places.webp",
+                  70424
+                ]
+              ],
+              "measurements": [
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 17.5,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.7,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 17.5,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.8,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 17.5,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.7,
+                    "over50": 0
+                  }
+                }
+              ],
+              "rate": 60,
+              "p95": 17.5,
+              "glLost": "canvas",
+              "history": [
+                "canvas",
+                "webgl2",
+                "canvas"
+              ]
+            },
+            {
+              "driver": "canvas",
+              "actual": "canvas",
+              "buffer": [
+                780,
+                1001
+              ],
+              "atlasAndImages": 1316344,
+              "resources": [
+                [
+                  "land-valley.webp",
+                  51430
+                ],
+                [
+                  "boss.webp",
+                  6094
+                ],
+                [
+                  "rally.webp",
+                  170600
+                ],
+                [
+                  "boxers.webp",
+                  6152
+                ],
+                [
+                  "tools.webp",
+                  6598
+                ],
+                [
+                  "film.webp",
+                  6418
+                ],
+                [
+                  "pocket.webp",
+                  452570
+                ],
+                [
+                  "players.webp",
+                  546058
+                ],
+                [
+                  "places.webp",
+                  70424
+                ]
+              ],
+              "measurements": [
+                {
+                  "submit": {
+                    "count": 79,
+                    "rate": 30,
+                    "p95": 34.2,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.7,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 78,
+                    "rate": 30,
+                    "p95": 34,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.8,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 79,
+                    "rate": 30,
+                    "p95": 34.1,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.7,
+                    "over50": 0
+                  }
+                }
+              ],
+              "rate": 30,
+              "p95": 34.1,
+              "history": [
+                "canvas"
+              ]
+            }
+          ],
+          "problems": []
+        },
+        "webkit-1440x900@1": {
+          "engine": "27.2",
+          "width": 1440,
+          "height": 900,
+          "deviceScaleFactor": 1,
+          "samples": [
+            {
+              "driver": "webgpu",
+              "actual": "webgl2",
+              "buffer": [
+                1440,
+                625
+              ],
+              "atlasAndImages": 1801312,
+              "resources": [
+                [
+                  "land-valley.webp",
+                  51430
+                ],
+                [
+                  "rally.webp",
+                  170600
+                ],
+                [
+                  "boss.webp",
+                  6094
+                ],
+                [
+                  "boxers.webp",
+                  6152
+                ],
+                [
+                  "tools.webp",
+                  6598
+                ],
+                [
+                  "film.webp",
+                  6418
+                ],
+                [
+                  "meadow.webp",
+                  937538
+                ],
+                [
+                  "players.webp",
+                  546058
+                ],
+                [
+                  "places.webp",
+                  70424
+                ]
+              ],
+              "measurements": [
+                {
+                  "submit": {
+                    "count": 80,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  }
+                }
+              ],
+              "rate": 60,
+              "p95": 18,
+              "glLost": "canvas",
+              "staticDraws": 0,
+              "resumed": "webgl2",
+              "history": [
+                "canvas",
+                "webgl2",
+                "canvas",
+                "webgl2"
+              ]
+            },
+            {
+              "driver": "webgl2",
+              "actual": "webgl2",
+              "buffer": [
+                1440,
+                625
+              ],
+              "atlasAndImages": 1801312,
+              "resources": [
+                [
+                  "land-valley.webp",
+                  51430
+                ],
+                [
+                  "rally.webp",
+                  170600
+                ],
+                [
+                  "boss.webp",
+                  6094
+                ],
+                [
+                  "boxers.webp",
+                  6152
+                ],
+                [
+                  "tools.webp",
+                  6598
+                ],
+                [
+                  "film.webp",
+                  6418
+                ],
+                [
+                  "meadow.webp",
+                  937538
+                ],
+                [
+                  "players.webp",
+                  546058
+                ],
+                [
+                  "places.webp",
+                  70424
+                ]
+              ],
+              "measurements": [
+                {
+                  "submit": {
+                    "count": 79,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  }
+                }
+              ],
+              "rate": 60,
+              "p95": 18,
+              "glLost": "canvas",
+              "history": [
+                "canvas",
+                "webgl2",
+                "canvas"
+              ]
+            },
+            {
+              "driver": "canvas",
+              "actual": "canvas",
+              "buffer": [
+                1440,
+                625
+              ],
+              "atlasAndImages": 1801312,
+              "resources": [
+                [
+                  "land-valley.webp",
+                  51430
+                ],
+                [
+                  "rally.webp",
+                  170600
+                ],
+                [
+                  "boss.webp",
+                  6094
+                ],
+                [
+                  "boxers.webp",
+                  6152
+                ],
+                [
+                  "tools.webp",
+                  6598
+                ],
+                [
+                  "film.webp",
+                  6418
+                ],
+                [
+                  "meadow.webp",
+                  937538
+                ],
+                [
+                  "places.webp",
+                  70424
+                ],
+                [
+                  "players.webp",
+                  546058
+                ]
+              ],
+              "measurements": [
+                {
+                  "submit": {
+                    "count": 36,
+                    "rate": 30,
+                    "p95": 34,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 78,
+                    "rate": 30,
+                    "p95": 34,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 156,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 79,
+                    "rate": 30,
+                    "p95": 34,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  }
+                }
+              ],
+              "rate": 30,
+              "p95": 34,
+              "history": [
+                "canvas"
+              ]
+            }
+          ],
+          "problems": []
+        },
+        "webkit-390x844@3": {
+          "engine": "27.2",
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 3,
+          "samples": [
+            {
+              "driver": "webgpu",
+              "actual": "webgl2",
+              "buffer": [
+                780,
+                1001
+              ],
+              "atlasAndImages": 1316344,
+              "resources": [
+                [
+                  "land-valley.webp",
+                  51430
+                ],
+                [
+                  "boss.webp",
+                  6094
+                ],
+                [
+                  "rally.webp",
+                  170600
+                ],
+                [
+                  "boxers.webp",
+                  6152
+                ],
+                [
+                  "tools.webp",
+                  6598
+                ],
+                [
+                  "film.webp",
+                  6418
+                ],
+                [
+                  "pocket.webp",
+                  452570
+                ],
+                [
+                  "players.webp",
+                  546058
+                ],
+                [
+                  "places.webp",
+                  70424
+                ]
+              ],
+              "measurements": [
+                {
+                  "submit": {
+                    "count": 73,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 156,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 156,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  }
+                }
+              ],
+              "rate": 60,
+              "p95": 18,
+              "glLost": "canvas",
+              "staticDraws": 0,
+              "resumed": "webgl2",
+              "history": [
+                "canvas",
+                "webgl2",
+                "canvas",
+                "webgl2"
+              ]
+            },
+            {
+              "driver": "webgl2",
+              "actual": "webgl2",
+              "buffer": [
+                780,
+                1001
+              ],
+              "atlasAndImages": 1316344,
+              "resources": [
+                [
+                  "land-valley.webp",
+                  51430
+                ],
+                [
+                  "rally.webp",
+                  170600
+                ],
+                [
+                  "boxers.webp",
+                  6152
+                ],
+                [
+                  "boss.webp",
+                  6094
+                ],
+                [
+                  "tools.webp",
+                  6598
+                ],
+                [
+                  "film.webp",
+                  6418
+                ],
+                [
+                  "pocket.webp",
+                  452570
+                ],
+                [
+                  "places.webp",
+                  70424
+                ],
+                [
+                  "players.webp",
+                  546058
+                ]
+              ],
+              "measurements": [
+                {
+                  "submit": {
+                    "count": 68,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 156,
+                    "rate": 59.6,
+                    "p95": 18,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 156,
+                    "rate": 59.7,
+                    "p95": 18,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60.1,
+                    "p95": 18,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  }
+                }
+              ],
+              "rate": 60,
+              "p95": 18,
+              "glLost": "canvas",
+              "history": [
+                "canvas",
+                "webgl2",
+                "canvas"
+              ]
+            },
+            {
+              "driver": "canvas",
+              "actual": "canvas",
+              "buffer": [
+                780,
+                1001
+              ],
+              "atlasAndImages": 1316344,
+              "resources": [
+                [
+                  "land-valley.webp",
+                  51430
+                ],
+                [
+                  "rally.webp",
+                  170600
+                ],
+                [
+                  "boss.webp",
+                  6094
+                ],
+                [
+                  "boxers.webp",
+                  6152
+                ],
+                [
+                  "tools.webp",
+                  6598
+                ],
+                [
+                  "film.webp",
+                  6418
+                ],
+                [
+                  "pocket.webp",
+                  452570
+                ],
+                [
+                  "places.webp",
+                  70424
+                ],
+                [
+                  "players.webp",
+                  546058
+                ]
+              ],
+              "measurements": [
+                {
+                  "submit": {
+                    "count": 34,
+                    "rate": 30,
+                    "p95": 34,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 78,
+                    "rate": 30,
+                    "p95": 35,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 79,
+                    "rate": 30,
+                    "p95": 34,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  }
+                }
+              ],
+              "rate": 30,
+              "p95": 34,
+              "history": [
+                "canvas"
+              ]
+            }
+          ],
+          "problems": []
+        }
+      },
+      "gpu": {
+        "1440x900@1": {
+          "engine": "159.0.8154.110",
+          "project": "play",
+          "width": 1440,
+          "height": 900,
+          "deviceScaleFactor": 1,
+          "groups": 3,
+          "frames": 120,
+          "note": "GPU timing scope differs. WebGPU times the render pass. WebGL only times drawArraysInstanced. Includes browser timestamp rounding and scheduling. Never treat this as input latency, full frame time or a cross-API speed ranking.",
+          "results": [
+            {
+              "driver": "webgpu",
+              "actual": "webgpu",
+              "adapter": "metal-3",
+              "api": "timestamp-query",
+              "ns": [
+                262144,
+                196608,
+                196608,
+                262144,
+                262144,
+                262144,
+                327680,
+                393216,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                589824,
+                524288,
+                524288,
+                524288,
+                589824,
+                524288,
+                524288,
+                524288,
+                458752,
+                524288,
+                524288,
+                524288,
+                524288,
+                786432,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                458752,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                589824,
+                589824,
+                589824,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                589824,
+                524288,
+                524288,
+                458752,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                458752,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                589824,
+                589824,
+                524288,
+                589824,
+                589824,
+                524288,
+                524288,
+                1048576,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                589824,
+                524288,
+                589824,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                589824,
+                589824,
+                524288,
+                589824,
+                589824,
+                524288,
+                524288,
+                524288,
+                524288,
+                327680,
+                196608,
+                196608,
+                262144,
+                262144,
+                262144,
+                524288,
+                524288,
+                524288,
+                524288,
+                196608,
+                131072,
+                196608,
+                196608,
+                327680,
+                393216,
+                983040,
+                589824,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                196608,
+                196608,
+                196608,
+                262144,
+                327680,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                458752,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                589824,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                589824,
+                524288,
+                589824,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                589824,
+                589824,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                393216,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                327680,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                458752,
+                524288,
+                524288,
+                458752,
+                524288,
+                524288
+              ],
+              "canvasSize": [
+                1440,
+                625
+              ],
+              "minInstances": 44,
+              "maxInstances": 45,
+              "stats": {
+                "count": 360,
+                "zero": 0,
+                "p50ms": 0.524288,
+                "p95ms": 0.589824,
+                "p99ms": 0.589824,
+                "meanMs": 0.51063
+              },
+              "groups": [
+                {
+                  "count": 120,
+                  "zero": 0,
+                  "p50ms": 0.524288,
+                  "p95ms": 0.589824,
+                  "p99ms": 0.589824,
+                  "meanMs": 0.51063
+                },
+                {
+                  "count": 120,
+                  "zero": 0,
+                  "p50ms": 0.524288,
+                  "p95ms": 0.589824,
+                  "p99ms": 0.98304,
+                  "meanMs": 0.49862
+                },
+                {
+                  "count": 120,
+                  "zero": 0,
+                  "p50ms": 0.524288,
+                  "p95ms": 0.524288,
+                  "p99ms": 0.589824,
+                  "meanMs": 0.52265
+                }
+              ]
+            },
+            {
+              "driver": "webgl2",
+              "actual": "webgl2",
+              "api": "EXT_disjoint_timer_query_webgl2",
+              "ns": [
+                637208,
+                639875,
+                671499,
+                639708,
+                633374,
+                632750,
+                637874,
+                639500,
+                638166,
+                640500,
+                644958,
+                636124,
+                638666,
+                636333,
+                634124,
+                638999,
+                636958,
+                635874,
+                634249,
+                636999,
+                639249,
+                642374,
+                905833,
+                713208,
+                1012208,
+                1023375,
+                966874,
+                968958,
+                713000,
+                960666,
+                935958,
+                645874,
+                728000,
+                716749,
+                1360583,
+                997875,
+                878249,
+                875124,
+                767291,
+                852750,
+                872291,
+                709625,
+                940249,
+                821458,
+                1093499,
+                1090833,
+                834083,
+                1051999,
+                1032791,
+                636750,
+                637749,
+                641499,
+                650916,
+                637999,
+                636958,
+                1068749,
+                639250,
+                637124,
+                638000,
+                636166,
+                638250,
+                637875,
+                634958,
+                636874,
+                638875,
+                637249,
+                641375,
+                641124,
+                647125,
+                644000,
+                647499,
+                649458,
+                641708,
+                641583,
+                645291,
+                642291,
+                638875,
+                641375,
+                640125,
+                638541,
+                635500,
+                638041,
+                638499,
+                645250,
+                636083,
+                636874,
+                639499,
+                633750,
+                637166,
+                637541,
+                637208,
+                637833,
+                637041,
+                636874,
+                635624,
+                652833,
+                635875,
+                636750,
+                635916,
+                632250,
+                636583,
+                1002749,
+                1057958,
+                934000,
+                848666,
+                898000,
+                719000,
+                926750,
+                949083,
+                967125,
+                1000708,
+                741249,
+                911916,
+                1013750,
+                959333,
+                1009500,
+                845208,
+                1132125,
+                854416,
+                959041,
+                959499,
+                989916,
+                952874,
+                1029750,
+                1003291,
+                852625,
+                966999,
+                987374,
+                941791,
+                926000,
+                958249,
+                968958,
+                907541,
+                928124,
+                731249,
+                956000,
+                925666,
+                975416,
+                984041,
+                720583,
+                982375,
+                960249,
+                953999,
+                910000,
+                858500,
+                1001416,
+                1004374,
+                1074125,
+                972999,
+                1000499,
+                947583,
+                552791,
+                513374,
+                650375,
+                620458,
+                740749,
+                833125,
+                1003000,
+                953208,
+                1026124,
+                961833,
+                850458,
+                1011458,
+                1091749,
+                859624,
+                903874,
+                695374,
+                726625,
+                713624,
+                740458,
+                781249,
+                726874,
+                740749,
+                673541,
+                674958,
+                639041,
+                587916,
+                636791,
+                636750,
+                634416,
+                632999,
+                634125,
+                642125,
+                635583,
+                640583,
+                661625,
+                637916,
+                638291,
+                635500,
+                634458,
+                643041,
+                636791,
+                639750,
+                643750,
+                637250,
+                639625,
+                637874,
+                639375,
+                642750,
+                637166,
+                636750,
+                637749,
+                597124,
+                635250,
+                646916,
+                603499,
+                636999,
+                637874,
+                633749,
+                635166,
+                634458,
+                635500,
+                638124,
+                640999,
+                636791,
+                708499,
+                639249,
+                641166,
+                637500,
+                981749,
+                1021125,
+                858750,
+                727374,
+                640375,
+                656875,
+                728624,
+                715875,
+                960125,
+                711958,
+                858624,
+                655416,
+                729124,
+                916749,
+                975500,
+                881124,
+                958999,
+                891375,
+                726125,
+                813083,
+                652250,
+                687208,
+                734833,
+                1036875,
+                718416,
+                742583,
+                979750,
+                730750,
+                1030708,
+                988874,
+                829875,
+                768375,
+                727541,
+                986416,
+                940541,
+                1043541,
+                1003499,
+                642749,
+                640999,
+                637416,
+                657375,
+                640791,
+                638041,
+                972749,
+                755249,
+                967708,
+                634833,
+                950499,
+                635208,
+                637833,
+                643750,
+                787500,
+                756708,
+                713750,
+                846333,
+                829208,
+                730583,
+                843666,
+                1006125,
+                1054666,
+                1000874,
+                935500,
+                923125,
+                569749,
+                567749,
+                575250,
+                683124,
+                644833,
+                699333,
+                665458,
+                754125,
+                787249,
+                654083,
+                650250,
+                639458,
+                638083,
+                635875,
+                635624,
+                636208,
+                639416,
+                639375,
+                635374,
+                641583,
+                592749,
+                637250,
+                639458,
+                637041,
+                639833,
+                633541,
+                636250,
+                637124,
+                635250,
+                637333,
+                639208,
+                639958,
+                637416,
+                632625,
+                637374,
+                636833,
+                640625,
+                637541,
+                633125,
+                639375,
+                643041,
+                641666,
+                635916,
+                832875,
+                640999,
+                634833,
+                637874,
+                636666,
+                640958,
+                634458,
+                638375,
+                634249,
+                637041,
+                603499,
+                640000,
+                649458,
+                705916,
+                972374,
+                883375,
+                643541,
+                913249,
+                698416,
+                989874,
+                752916,
+                710875,
+                1045000,
+                1045041,
+                907499,
+                1049666,
+                767958,
+                1007499,
+                1043958,
+                1030791,
+                961791,
+                967833,
+                967625,
+                1043875,
+                1006041
+              ],
+              "canvasSize": [
+                1440,
+                625
+              ],
+              "minInstances": 44,
+              "maxInstances": 45,
+              "stats": {
+                "count": 360,
+                "zero": 0,
+                "p50ms": 0.652833,
+                "p95ms": 1.030791,
+                "p99ms": 1.091749,
+                "meanMs": 0.76123
+              },
+              "groups": [
+                {
+                  "count": 120,
+                  "zero": 0,
+                  "p50ms": 0.641583,
+                  "p95ms": 1.051999,
+                  "p99ms": 1.132125,
+                  "meanMs": 0.74953
+                },
+                {
+                  "count": 120,
+                  "zero": 0,
+                  "p50ms": 0.726125,
+                  "p95ms": 1.004374,
+                  "p99ms": 1.074125,
+                  "meanMs": 0.77898
+                },
+                {
+                  "count": 120,
+                  "zero": 0,
+                  "p50ms": 0.654083,
+                  "p95ms": 1.043541,
+                  "p99ms": 1.049666,
+                  "meanMs": 0.75518
+                }
+              ]
+            }
+          ],
+          "errors": []
+        },
+        "390x844@3": {
+          "engine": "159.0.8154.110",
+          "project": "play",
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 3,
+          "groups": 3,
+          "frames": 120,
+          "note": "GPU timing scope differs. WebGPU times the render pass. WebGL only times drawArraysInstanced. Includes browser timestamp rounding and scheduling. Never treat this as input latency, full frame time or a cross-API speed ranking.",
+          "results": [
+            {
+              "driver": "webgpu",
+              "actual": "webgpu",
+              "adapter": "metal-3",
+              "api": "timestamp-query",
+              "ns": [
+                524288,
+                458752,
+                524288,
+                458752,
+                524288,
+                524288,
+                458752,
+                458752,
+                524288,
+                458752,
+                458752,
+                524288,
+                524288,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                524288,
+                458752,
+                458752,
+                524288,
+                524288,
+                458752,
+                524288,
+                458752,
+                458752,
+                524288,
+                524288,
+                458752,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                458752,
+                524288,
+                524288,
+                458752,
+                458752,
+                458752,
+                524288,
+                458752,
+                524288,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                524288,
+                458752,
+                458752,
+                458752,
+                458752,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                458752,
+                458752,
+                524288,
+                524288,
+                458752,
+                458752,
+                524288,
+                524288,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                524288,
+                458752,
+                458752,
+                458752,
+                524288,
+                524288,
+                458752,
+                524288,
+                524288,
+                524288,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                524288,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                524288,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                524288,
+                524288,
+                524288,
+                524288,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                524288,
+                458752,
+                524288,
+                458752,
+                458752,
+                524288,
+                458752,
+                524288,
+                524288,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                524288,
+                524288,
+                524288,
+                458752,
+                458752,
+                524288,
+                524288,
+                524288,
+                524288,
+                458752,
+                458752,
+                458752,
+                524288,
+                458752,
+                458752,
+                524288,
+                458752,
+                524288,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                524288,
+                458752,
+                458752,
+                458752,
+                524288,
+                458752,
+                524288,
+                458752,
+                524288,
+                458752,
+                458752,
+                458752,
+                524288,
+                524288,
+                458752,
+                458752,
+                524288,
+                524288,
+                458752,
+                524288,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                524288,
+                196608,
+                196608,
+                196608,
+                196608,
+                327680,
+                262144,
+                524288,
+                458752,
+                458752,
+                524288,
+                524288,
+                458752,
+                458752,
+                458752,
+                524288,
+                524288,
+                524288,
+                458752,
+                458752,
+                458752,
+                524288,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                524288,
+                458752,
+                458752,
+                458752,
+                524288,
+                458752,
+                524288,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                524288,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                524288,
+                524288,
+                458752,
+                458752,
+                524288,
+                524288,
+                458752,
+                524288,
+                458752,
+                524288,
+                524288,
+                458752,
+                524288,
+                524288,
+                524288,
+                458752,
+                524288,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                524288,
+                458752,
+                458752,
+                524288,
+                524288,
+                524288,
+                458752,
+                524288,
+                524288,
+                524288,
+                524288,
+                458752,
+                131072,
+                131072,
+                262144,
+                196608,
+                262144,
+                262144,
+                262144,
+                458752,
+                458752,
+                524288,
+                524288,
+                524288,
+                458752,
+                524288,
+                524288,
+                524288,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                524288,
+                458752,
+                524288,
+                458752,
+                458752,
+                196608,
+                196608,
+                196608,
+                196608,
+                262144,
+                196608,
+                524288,
+                327680,
+                458752,
+                524288,
+                458752,
+                524288,
+                458752,
+                458752,
+                458752,
+                524288,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                458752,
+                524288,
+                458752,
+                458752,
+                524288,
+                524288,
+                458752,
+                458752,
+                524288,
+                458752,
+                458752,
+                524288,
+                524288,
+                524288,
+                458752,
+                458752,
+                458752,
+                524288,
+                458752,
+                458752,
+                524288,
+                524288,
+                458752,
+                458752,
+                458752,
+                458752,
+                524288,
+                458752,
+                458752,
+                524288
+              ],
+              "canvasSize": [
+                780,
+                1001
+              ],
+              "minInstances": 44,
+              "maxInstances": 45,
+              "stats": {
+                "count": 360,
+                "zero": 0,
+                "p50ms": 0.458752,
+                "p95ms": 0.524288,
+                "p99ms": 0.524288,
+                "meanMs": 0.46804
+              },
+              "groups": [
+                {
+                  "count": 120,
+                  "zero": 0,
+                  "p50ms": 0.458752,
+                  "p95ms": 0.524288,
+                  "p99ms": 0.524288,
+                  "meanMs": 0.48387
+                },
+                {
+                  "count": 120,
+                  "zero": 0,
+                  "p50ms": 0.458752,
+                  "p95ms": 0.524288,
+                  "p99ms": 0.524288,
+                  "meanMs": 0.46694
+                },
+                {
+                  "count": 120,
+                  "zero": 0,
+                  "p50ms": 0.458752,
+                  "p95ms": 0.524288,
+                  "p99ms": 0.524288,
+                  "meanMs": 0.45329
+                }
+              ]
+            },
+            {
+              "driver": "webgl2",
+              "actual": "webgl2",
+              "api": "EXT_disjoint_timer_query_webgl2",
+              "ns": [
+                549499,
+                616916,
+                640999,
+                598500,
+                625833,
+                625000,
+                643499,
+                700499,
+                633125,
+                722499,
+                582124,
+                868041,
+                581625,
+                555625,
+                635750,
+                654375,
+                1062375,
+                1018833,
+                507166,
+                319208,
+                501249,
+                370499,
+                461666,
+                474208,
+                356833,
+                492250,
+                1278124,
+                828458,
+                584624,
+                582124,
+                711291,
+                976875,
+                682125,
+                726208,
+                767249,
+                676791,
+                558999,
+                701625,
+                636333,
+                706624,
+                660624,
+                641249,
+                992875,
+                684833,
+                814666,
+                584083,
+                1140708,
+                662583,
+                581208,
+                702125,
+                702624,
+                675750,
+                582874,
+                582291,
+                629708,
+                584999,
+                551124,
+                717416,
+                558874,
+                587291,
+                647041,
+                826125,
+                630749,
+                1043166,
+                748499,
+                701624,
+                673624,
+                653541,
+                559249,
+                591624,
+                592708,
+                599374,
+                591750,
+                585500,
+                583791,
+                583749,
+                590625,
+                584875,
+                588041,
+                584500,
+                582291,
+                583374,
+                583624,
+                583291,
+                581791,
+                583166,
+                591125,
+                582124,
+                584666,
+                583041,
+                584291,
+                583916,
+                582083,
+                582041,
+                582833,
+                583666,
+                584374,
+                581791,
+                586666,
+                581291,
+                583750,
+                583125,
+                583124,
+                620666,
+                624875,
+                584499,
+                583791,
+                585833,
+                584041,
+                582374,
+                583833,
+                730499,
+                627541,
+                623375,
+                582250,
+                584000,
+                582500,
+                582624,
+                580249,
+                585249,
+                582124,
+                583833,
+                584583,
+                583833,
+                582874,
+                584208,
+                581500,
+                583500,
+                584374,
+                580416,
+                583750,
+                583083,
+                584750,
+                584000,
+                584250,
+                582374,
+                621458,
+                582624,
+                622833,
+                584833,
+                584249,
+                621624,
+                582874,
+                583208,
+                583208,
+                580958,
+                628124,
+                624625,
+                621416,
+                586125,
+                582541,
+                583749,
+                582249,
+                584124,
+                584166,
+                582250,
+                582083,
+                581291,
+                584333,
+                584083,
+                584666,
+                584208,
+                549708,
+                584958,
+                552166,
+                583541,
+                583750,
+                587875,
+                583791,
+                584124,
+                584083,
+                584333,
+                585166,
+                581041,
+                624208,
+                585125,
+                583333,
+                584208,
+                708125,
+                583625,
+                963874,
+                582375,
+                579999,
+                578916,
+                582374,
+                583750,
+                586458,
+                585416,
+                659499,
+                708625,
+                549041,
+                584916,
+                693375,
+                583833,
+                550791,
+                584666,
+                582083,
+                582375,
+                624499,
+                584374,
+                583333,
+                584291,
+                583166,
+                584374,
+                583374,
+                581750,
+                583833,
+                584208,
+                582875,
+                585125,
+                582375,
+                584166,
+                585499,
+                581583,
+                585375,
+                584208,
+                583583,
+                582374,
+                584208,
+                582625,
+                582874,
+                584041,
+                627125,
+                584291,
+                621500,
+                581958,
+                582208,
+                579874,
+                581000,
+                584500,
+                585499,
+                583999,
+                583000,
+                583000,
+                583833,
+                583333,
+                581208,
+                584708,
+                582083,
+                583083,
+                584833,
+                583083,
+                585333,
+                585875,
+                583708,
+                582124,
+                584124,
+                583416,
+                583750,
+                584124,
+                582750,
+                583000,
+                583291,
+                583250,
+                626499,
+                582208,
+                583250,
+                584833,
+                583000,
+                636500,
+                582250,
+                624499,
+                583541,
+                585125,
+                553958,
+                586000,
+                582124,
+                584083,
+                583500,
+                583791,
+                582000,
+                584624,
+                583874,
+                584249,
+                583125,
+                661000,
+                961416,
+                624166,
+                582500,
+                583916,
+                823250,
+                584166,
+                581999,
+                605000,
+                624125,
+                583750,
+                584458,
+                604125,
+                641833,
+                621000,
+                583625,
+                550166,
+                548833,
+                603499,
+                626375,
+                581291,
+                621916,
+                557958,
+                581125,
+                622416,
+                582499,
+                582750,
+                620250,
+                604124,
+                547999,
+                583666,
+                622291,
+                608000,
+                618999,
+                581333,
+                580874,
+                628791,
+                579416,
+                623375,
+                552958,
+                583874,
+                545874,
+                625916,
+                621166,
+                583750,
+                583000,
+                583750,
+                583583,
+                582000,
+                621083,
+                581041,
+                619624,
+                627000,
+                582041,
+                581833,
+                586291,
+                584916,
+                584458,
+                584541,
+                581666,
+                583916,
+                582374,
+                622791,
+                584250,
+                584124,
+                582916,
+                624749,
+                582208,
+                583833,
+                621249,
+                583624,
+                609625,
+                582208,
+                620791,
+                581125,
+                584166,
+                582750,
+                581333,
+                581624,
+                628916,
+                591791,
+                592374,
+                592458,
+                591374,
+                592500
+              ],
+              "canvasSize": [
+                780,
+                1001
+              ],
+              "minInstances": 44,
+              "maxInstances": 45,
+              "stats": {
+                "count": 360,
+                "zero": 0,
+                "p50ms": 0.584124,
+                "p95ms": 0.722499,
+                "p99ms": 1.043166,
+                "meanMs": 0.60899
+              },
+              "groups": [
+                {
+                  "count": 120,
+                  "zero": 0,
+                  "p50ms": 0.5855,
+                  "p95ms": 0.976875,
+                  "p99ms": 1.140708,
+                  "meanMs": 0.63719
+                },
+                {
+                  "count": 120,
+                  "zero": 0,
+                  "p50ms": 0.583833,
+                  "p95ms": 0.627125,
+                  "p99ms": 0.708625,
+                  "meanMs": 0.59251
+                },
+                {
+                  "count": 120,
+                  "zero": 0,
+                  "p50ms": 0.583916,
+                  "p95ms": 0.628791,
+                  "p99ms": 0.82325,
+                  "meanMs": 0.59728
+                }
+              ]
+            }
+          ],
+          "errors": []
+        }
+      }
+    },
+    "temple": {
+      "submission": {
+        "chrome-1440x900@1": {
+          "engine": "159.0.8154.110",
+          "width": 1440,
+          "height": 900,
+          "deviceScaleFactor": 1,
+          "samples": [
+            {
+              "driver": "webgpu",
+              "actual": "webgpu",
+              "buffer": [
+                753,
+                678
+              ],
+              "atlasAndImages": 1726349,
+              "resources": [
+                [
+                  "altar.webp",
+                  111716
+                ],
+                [
+                  "brocade.svg",
+                  645
+                ],
+                [
+                  "serif-small.ttf",
+                  74176
+                ],
+                [
+                  "brush-small.ttf",
+                  141088
+                ],
+                [
+                  "rank.webp",
+                  15184
+                ],
+                [
+                  "muyu.webp",
+                  20692
+                ],
+                [
+                  "striker.webp",
+                  7226
+                ],
+                [
+                  "hall.webp",
+                  1355622
+                ]
+              ],
+              "adapter": "metal-3",
+              "measurements": [
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18.3,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.7,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18.1,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.8,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18.1,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.7,
+                    "over50": 0
+                  }
+                }
+              ],
+              "rate": 60,
+              "p95": 18.1,
+              "lost": "webgl2",
+              "glLost": "canvas",
+              "staticDraws": 0,
+              "resumed": "webgpu",
+              "history": [
+                "canvas",
+                "webgpu",
+                "canvas",
+                "webgl2",
+                "canvas",
+                "webgpu"
+              ]
+            },
+            {
+              "driver": "webgl2",
+              "actual": "webgl2",
+              "buffer": [
+                753,
+                678
+              ],
+              "atlasAndImages": 1726349,
+              "resources": [
+                [
+                  "altar.webp",
+                  111716
+                ],
+                [
+                  "brocade.svg",
+                  645
+                ],
+                [
+                  "brush-small.ttf",
+                  141088
+                ],
+                [
+                  "serif-small.ttf",
+                  74176
+                ],
+                [
+                  "rank.webp",
+                  15184
+                ],
+                [
+                  "muyu.webp",
+                  20692
+                ],
+                [
+                  "striker.webp",
+                  7226
+                ],
+                [
+                  "hall.webp",
+                  1355622
+                ]
+              ],
+              "measurements": [
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18.1,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.8,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.8,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18.1,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.7,
+                    "over50": 0
+                  }
+                }
+              ],
+              "rate": 60,
+              "p95": 18.1,
+              "glLost": "canvas",
+              "history": [
+                "canvas",
+                "webgl2",
+                "canvas"
+              ]
+            },
+            {
+              "driver": "canvas",
+              "actual": "canvas",
+              "buffer": [
+                753,
+                678
+              ],
+              "atlasAndImages": 1726349,
+              "resources": [
+                [
+                  "altar.webp",
+                  111716
+                ],
+                [
+                  "brocade.svg",
+                  645
+                ],
+                [
+                  "brush-small.ttf",
+                  141088
+                ],
+                [
+                  "serif-small.ttf",
+                  74176
+                ],
+                [
+                  "muyu.webp",
+                  20692
+                ],
+                [
+                  "rank.webp",
+                  15184
+                ],
+                [
+                  "striker.webp",
+                  7226
+                ],
+                [
+                  "hall.webp",
+                  1355622
+                ]
+              ],
+              "measurements": [
+                {
+                  "submit": {
+                    "count": 78,
+                    "rate": 30,
+                    "p95": 35,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.8,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 79,
+                    "rate": 30,
+                    "p95": 34.8,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.8,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 78,
+                    "rate": 30,
+                    "p95": 34.8,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.8,
+                    "over50": 0
+                  }
+                }
+              ],
+              "rate": 30,
+              "p95": 34.8,
+              "history": [
+                "canvas"
+              ]
+            }
+          ],
+          "problems": []
+        },
+        "chrome-390x844@3": {
+          "engine": "159.0.8154.110",
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 3,
+          "samples": [
+            {
+              "driver": "webgpu",
+              "actual": "webgpu",
+              "buffer": [
+                1080,
+                1231
+              ],
+              "atlasAndImages": 1127961,
+              "resources": [
+                [
+                  "altar.webp",
+                  111716
+                ],
+                [
+                  "brocade.svg",
+                  645
+                ],
+                [
+                  "serif-small.ttf",
+                  74176
+                ],
+                [
+                  "brush-small.ttf",
+                  141088
+                ],
+                [
+                  "rank.webp",
+                  15184
+                ],
+                [
+                  "muyu.webp",
+                  20692
+                ],
+                [
+                  "striker.webp",
+                  7226
+                ],
+                [
+                  "small.webp",
+                  757234
+                ]
+              ],
+              "adapter": "metal-3",
+              "measurements": [
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18.1,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.8,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18.3,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.7,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18.1,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.8,
+                    "over50": 0
+                  }
+                }
+              ],
+              "rate": 60,
+              "p95": 18.1,
+              "lost": "webgl2",
+              "glLost": "canvas",
+              "staticDraws": 0,
+              "resumed": "webgpu",
+              "history": [
+                "canvas",
+                "webgpu",
+                "canvas",
+                "webgl2",
+                "canvas",
+                "webgpu"
+              ]
+            },
+            {
+              "driver": "webgl2",
+              "actual": "webgl2",
+              "buffer": [
+                1080,
+                1231
+              ],
+              "atlasAndImages": 1127961,
+              "resources": [
+                [
+                  "altar.webp",
+                  111716
+                ],
+                [
+                  "brocade.svg",
+                  645
+                ],
+                [
+                  "brush-small.ttf",
+                  141088
+                ],
+                [
+                  "serif-small.ttf",
+                  74176
+                ],
+                [
+                  "rank.webp",
+                  15184
+                ],
+                [
+                  "muyu.webp",
+                  20692
+                ],
+                [
+                  "striker.webp",
+                  7226
+                ],
+                [
+                  "small.webp",
+                  757234
+                ]
+              ],
+              "measurements": [
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18.1,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.7,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18.2,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.8,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18.1,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.7,
+                    "over50": 0
+                  }
+                }
+              ],
+              "rate": 60,
+              "p95": 18.1,
+              "glLost": "canvas",
+              "history": [
+                "canvas",
+                "webgl2",
+                "canvas"
+              ]
+            },
+            {
+              "driver": "canvas",
+              "actual": "canvas",
+              "buffer": [
+                1080,
+                1231
+              ],
+              "atlasAndImages": 1127961,
+              "resources": [
+                [
+                  "altar.webp",
+                  111716
+                ],
+                [
+                  "brocade.svg",
+                  645
+                ],
+                [
+                  "brush-small.ttf",
+                  141088
+                ],
+                [
+                  "serif-small.ttf",
+                  74176
+                ],
+                [
+                  "rank.webp",
+                  15184
+                ],
+                [
+                  "muyu.webp",
+                  20692
+                ],
+                [
+                  "striker.webp",
+                  7226
+                ],
+                [
+                  "small.webp",
+                  757234
+                ]
+              ],
+              "measurements": [
+                {
+                  "submit": {
+                    "count": 79,
+                    "rate": 30,
+                    "p95": 34.9,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.7,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 78,
+                    "rate": 30,
+                    "p95": 34.7,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.7,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 79,
+                    "rate": 30,
+                    "p95": 34.8,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 16.7,
+                    "over50": 0
+                  }
+                }
+              ],
+              "rate": 30,
+              "p95": 34.8,
+              "history": [
+                "canvas"
+              ]
+            }
+          ],
+          "problems": []
+        },
+        "webkit-1440x900@1": {
+          "engine": "27.2",
+          "width": 1440,
+          "height": 900,
+          "deviceScaleFactor": 1,
+          "samples": [
+            {
+              "driver": "webgpu",
+              "actual": "webgl2",
+              "buffer": [
+                753,
+                678
+              ],
+              "atlasAndImages": 1726349,
+              "resources": [
+                [
+                  "altar.webp",
+                  111716
+                ],
+                [
+                  "rank.webp",
+                  15184
+                ],
+                [
+                  "muyu.webp",
+                  20692
+                ],
+                [
+                  "striker.webp",
+                  7226
+                ],
+                [
+                  "brocade.svg",
+                  645
+                ],
+                [
+                  "brush-small.ttf",
+                  141088
+                ],
+                [
+                  "serif-small.ttf",
+                  74176
+                ],
+                [
+                  "hall.webp",
+                  1355622
+                ]
+              ],
+              "measurements": [
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  }
+                }
+              ],
+              "rate": 60,
+              "p95": 19,
+              "glLost": "canvas",
+              "staticDraws": 0,
+              "resumed": "webgl2",
+              "history": [
+                "canvas",
+                "webgl2",
+                "canvas",
+                "webgl2"
+              ]
+            },
+            {
+              "driver": "webgl2",
+              "actual": "webgl2",
+              "buffer": [
+                753,
+                678
+              ],
+              "atlasAndImages": 1726349,
+              "resources": [
+                [
+                  "altar.webp",
+                  111716
+                ],
+                [
+                  "rank.webp",
+                  15184
+                ],
+                [
+                  "brush-small.ttf",
+                  141088
+                ],
+                [
+                  "serif-small.ttf",
+                  74176
+                ],
+                [
+                  "muyu.webp",
+                  20692
+                ],
+                [
+                  "striker.webp",
+                  7226
+                ],
+                [
+                  "brocade.svg",
+                  645
+                ],
+                [
+                  "hall.webp",
+                  1355622
+                ]
+              ],
+              "measurements": [
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 156,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 156,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  }
+                }
+              ],
+              "rate": 60,
+              "p95": 19,
+              "glLost": "canvas",
+              "history": [
+                "canvas",
+                "webgl2",
+                "canvas"
+              ]
+            },
+            {
+              "driver": "canvas",
+              "actual": "canvas",
+              "buffer": [
+                753,
+                678
+              ],
+              "atlasAndImages": 1726349,
+              "resources": [
+                [
+                  "altar.webp",
+                  111716
+                ],
+                [
+                  "rank.webp",
+                  15184
+                ],
+                [
+                  "brush-small.ttf",
+                  141088
+                ],
+                [
+                  "serif-small.ttf",
+                  74176
+                ],
+                [
+                  "muyu.webp",
+                  20692
+                ],
+                [
+                  "striker.webp",
+                  7226
+                ],
+                [
+                  "brocade.svg",
+                  645
+                ],
+                [
+                  "hall.webp",
+                  1355622
+                ]
+              ],
+              "measurements": [
+                {
+                  "submit": {
+                    "count": 79,
+                    "rate": 30,
+                    "p95": 35,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 78,
+                    "rate": 30,
+                    "p95": 35,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 78,
+                    "rate": 30,
+                    "p95": 35,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 156,
+                    "rate": 60.1,
+                    "p95": 19,
+                    "over50": 0
+                  }
+                }
+              ],
+              "rate": 30,
+              "p95": 35,
+              "history": [
+                "canvas"
+              ]
+            }
+          ],
+          "problems": []
+        },
+        "webkit-390x844@3": {
+          "engine": "27.2",
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 3,
+          "samples": [
+            {
+              "driver": "webgpu",
+              "actual": "webgl2",
+              "buffer": [
+                1080,
+                1231
+              ],
+              "atlasAndImages": 1127961,
+              "resources": [
+                [
+                  "altar.webp",
+                  111716
+                ],
+                [
+                  "rank.webp",
+                  15184
+                ],
+                [
+                  "muyu.webp",
+                  20692
+                ],
+                [
+                  "serif-small.ttf",
+                  74176
+                ],
+                [
+                  "brush-small.ttf",
+                  141088
+                ],
+                [
+                  "striker.webp",
+                  7226
+                ],
+                [
+                  "brocade.svg",
+                  645
+                ],
+                [
+                  "small.webp",
+                  757234
+                ]
+              ],
+              "measurements": [
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  }
+                }
+              ],
+              "rate": 60,
+              "p95": 19,
+              "glLost": "canvas",
+              "staticDraws": 0,
+              "resumed": "webgl2",
+              "history": [
+                "canvas",
+                "webgl2",
+                "canvas",
+                "webgl2"
+              ]
+            },
+            {
+              "driver": "webgl2",
+              "actual": "webgl2",
+              "buffer": [
+                1080,
+                1231
+              ],
+              "atlasAndImages": 1127961,
+              "resources": [
+                [
+                  "altar.webp",
+                  111716
+                ],
+                [
+                  "rank.webp",
+                  15184
+                ],
+                [
+                  "serif-small.ttf",
+                  74176
+                ],
+                [
+                  "brush-small.ttf",
+                  141088
+                ],
+                [
+                  "muyu.webp",
+                  20692
+                ],
+                [
+                  "striker.webp",
+                  7226
+                ],
+                [
+                  "brocade.svg",
+                  645
+                ],
+                [
+                  "small.webp",
+                  757234
+                ]
+              ],
+              "measurements": [
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 156,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 156,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  }
+                }
+              ],
+              "rate": 60,
+              "p95": 19,
+              "glLost": "canvas",
+              "history": [
+                "canvas",
+                "webgl2",
+                "canvas"
+              ]
+            },
+            {
+              "driver": "canvas",
+              "actual": "canvas",
+              "buffer": [
+                1080,
+                1231
+              ],
+              "atlasAndImages": 1127961,
+              "resources": [
+                [
+                  "altar.webp",
+                  111716
+                ],
+                [
+                  "rank.webp",
+                  15184
+                ],
+                [
+                  "muyu.webp",
+                  20692
+                ],
+                [
+                  "striker.webp",
+                  7226
+                ],
+                [
+                  "brocade.svg",
+                  645
+                ],
+                [
+                  "small.webp",
+                  757234
+                ],
+                [
+                  "brush-small.ttf",
+                  141088
+                ],
+                [
+                  "serif-small.ttf",
+                  74176
+                ]
+              ],
+              "measurements": [
+                {
+                  "submit": {
+                    "count": 78,
+                    "rate": 30,
+                    "p95": 35,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 157,
+                    "rate": 60,
+                    "p95": 18,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 78,
+                    "rate": 30,
+                    "p95": 35,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 156,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  }
+                },
+                {
+                  "submit": {
+                    "count": 78,
+                    "rate": 30,
+                    "p95": 35,
+                    "over50": 0
+                  },
+                  "animation": {
+                    "count": 156,
+                    "rate": 60,
+                    "p95": 19,
+                    "over50": 0
+                  }
+                }
+              ],
+              "rate": 30,
+              "p95": 35,
+              "history": [
+                "canvas"
+              ]
+            }
+          ],
+          "problems": []
+        }
+      },
+      "gpu": {
+        "1440x900@1": {
+          "engine": "159.0.8154.110",
+          "project": "temple",
+          "width": 1440,
+          "height": 900,
+          "deviceScaleFactor": 1,
+          "groups": 3,
+          "frames": 120,
+          "note": "GPU timing scope differs. WebGPU times the render pass. WebGL only times drawArraysInstanced. Includes browser timestamp rounding and scheduling. Never treat this as input latency, full frame time or a cross-API speed ranking.",
+          "results": [
+            {
+              "driver": "webgpu",
+              "actual": "webgpu",
+              "adapter": "metal-3",
+              "api": "timestamp-query",
+              "ns": [
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                589824,
+                524288,
+                524288,
+                589824,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                655360,
+                524288,
+                655360,
+                524288,
+                524288,
+                524288,
+                524288,
+                458752,
+                524288,
+                589824,
+                524288,
+                524288,
+                589824,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                655360,
+                524288,
+                524288,
+                524288,
+                524288,
+                458752,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                983040,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                655360,
+                524288,
+                524288,
+                458752,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                655360,
+                524288,
+                524288,
+                524288,
+                655360,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                458752,
+                524288,
+                524288,
+                524288,
+                589824,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                655360,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                458752,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                655360,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                458752,
+                524288,
+                524288,
+                524288,
+                458752,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                589824,
+                524288,
+                524288,
+                524288,
+                655360,
+                589824,
+                524288,
+                524288,
+                589824,
+                589824,
+                458752,
+                589824,
+                655360,
+                589824,
+                524288,
+                589824,
+                655360,
+                655360,
+                589824,
+                589824,
+                589824,
+                655360,
+                589824,
+                589824,
+                720896,
+                655360,
+                524288,
+                524288,
+                589824,
+                524288,
+                655360,
+                589824,
+                589824,
+                720896,
+                720896,
+                589824,
+                524288,
+                983040,
+                589824,
+                720896,
+                720896,
+                524288,
+                589824,
+                983040,
+                655360,
+                589824,
+                589824,
+                524288,
+                524288,
+                524288,
+                655360,
+                524288,
+                458752,
+                524288,
+                458752,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                786432,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                589824,
+                524288,
+                589824,
+                524288,
+                589824,
+                589824,
+                524288,
+                458752,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                589824,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                589824,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                655360,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                655360,
+                524288,
+                524288,
+                524288,
+                524288,
+                458752,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                720896,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                458752,
+                524288,
+                524288,
+                524288,
+                524288,
+                458752,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288,
+                524288
+              ],
+              "canvasSize": [
+                753,
+                678
+              ],
+              "minInstances": 56,
+              "maxInstances": 60,
+              "stats": {
+                "count": 360,
+                "zero": 0,
+                "p50ms": 0.524288,
+                "p95ms": 0.65536,
+                "p99ms": 0.786432,
+                "meanMs": 0.54213
+              },
+              "groups": [
+                {
+                  "count": 120,
+                  "zero": 0,
+                  "p50ms": 0.524288,
+                  "p95ms": 0.65536,
+                  "p99ms": 0.65536,
+                  "meanMs": 0.53576
+                },
+                {
+                  "count": 120,
+                  "zero": 0,
+                  "p50ms": 0.524288,
+                  "p95ms": 0.720896,
+                  "p99ms": 0.98304,
+                  "meanMs": 0.56143
+                },
+                {
+                  "count": 120,
+                  "zero": 0,
+                  "p50ms": 0.524288,
+                  "p95ms": 0.589824,
+                  "p99ms": 0.65536,
+                  "meanMs": 0.5292
+                }
+              ]
+            },
+            {
+              "driver": "webgl2",
+              "actual": "webgl2",
+              "api": "EXT_disjoint_timer_query_webgl2",
+              "ns": [
+                759291,
+                640958,
+                578750,
+                644250,
+                647374,
+                588624,
+                579541,
+                630166,
+                634958,
+                667749,
+                583374,
+                586541,
+                584791,
+                572249,
+                579708,
+                581666,
+                576166,
+                650500,
+                574416,
+                578833,
+                589041,
+                579666,
+                580749,
+                592916,
+                588916,
+                659791,
+                589374,
+                580041,
+                604916,
+                585875,
+                595041,
+                593791,
+                665666,
+                671499,
+                578791,
+                657500,
+                573791,
+                581333,
+                679041,
+                600875,
+                666624,
+                676500,
+                576416,
+                673624,
+                584750,
+                596374,
+                586416,
+                592166,
+                681250,
+                678125,
+                588249,
+                680833,
+                591125,
+                590124,
+                581541,
+                582833,
+                584875,
+                585749,
+                674250,
+                601083,
+                674708,
+                585791,
+                671875,
+                700791,
+                593416,
+                596958,
+                584583,
+                674000,
+                586750,
+                590374,
+                576624,
+                575875,
+                584875,
+                591374,
+                583833,
+                585666,
+                616374,
+                588416,
+                679999,
+                585375,
+                594124,
+                589000,
+                676833,
+                588375,
+                576374,
+                680791,
+                663875,
+                591624,
+                662041,
+                590208,
+                640250,
+                672374,
+                675999,
+                632291,
+                589875,
+                665333,
+                581125,
+                586374,
+                683166,
+                583791,
+                591624,
+                677874,
+                664416,
+                607249,
+                597083,
+                577625,
+                582625,
+                585875,
+                591999,
+                580374,
+                587916,
+                628458,
+                598041,
+                577041,
+                583250,
+                582000,
+                682708,
+                596624,
+                600249,
+                591250,
+                586333,
+                585375,
+                667416,
+                675874,
+                597125,
+                597000,
+                588874,
+                583874,
+                680333,
+                584624,
+                575000,
+                581458,
+                604124,
+                663791,
+                678625,
+                600958,
+                680249,
+                584375,
+                604624,
+                678791,
+                681041,
+                698124,
+                680291,
+                696708,
+                690833,
+                604124,
+                688541,
+                603625,
+                682833,
+                672124,
+                682083,
+                694708,
+                692625,
+                810625,
+                672708,
+                1628666,
+                824749,
+                893749,
+                603499,
+                911999,
+                937124,
+                602083,
+                903708,
+                937499,
+                924624,
+                945499,
+                999958,
+                963749,
+                1030958,
+                989499,
+                595125,
+                604750,
+                607208,
+                576708,
+                966124,
+                764208,
+                571375,
+                608666,
+                734500,
+                1075375,
+                597249,
+                628999,
+                935624,
+                948250,
+                949374,
+                600499,
+                972708,
+                962166,
+                957874,
+                941000,
+                959750,
+                975000,
+                1003624,
+                680875,
+                591124,
+                582874,
+                921333,
+                583166,
+                902875,
+                898083,
+                933000,
+                1097083,
+                900333,
+                893166,
+                677333,
+                687374,
+                685583,
+                681874,
+                696833,
+                688875,
+                710541,
+                683041,
+                685875,
+                584166,
+                664249,
+                685041,
+                680000,
+                588958,
+                597499,
+                688958,
+                687125,
+                677375,
+                673666,
+                672541,
+                585875,
+                669999,
+                631249,
+                586249,
+                586125,
+                588416,
+                583791,
+                627833,
+                583999,
+                661124,
+                574083,
+                664625,
+                580458,
+                615916,
+                682166,
+                683083,
+                583833,
+                667958,
+                592749,
+                671500,
+                583750,
+                581041,
+                672625,
+                585458,
+                586375,
+                579749,
+                641249,
+                678749,
+                672333,
+                674166,
+                596750,
+                581791,
+                640374,
+                583625,
+                583874,
+                583125,
+                667958,
+                683583,
+                601999,
+                662958,
+                597958,
+                613624,
+                656958,
+                584291,
+                587208,
+                669166,
+                603250,
+                585125,
+                589124,
+                674833,
+                659999,
+                662041,
+                593374,
+                584416,
+                751791,
+                581750,
+                580208,
+                581666,
+                581500,
+                588249,
+                670375,
+                585875,
+                591124,
+                681250,
+                582458,
+                667333,
+                590916,
+                575166,
+                674500,
+                584333,
+                676625,
+                591500,
+                601625,
+                582124,
+                584500,
+                654875,
+                673166,
+                592333,
+                581250,
+                600499,
+                673125,
+                582874,
+                675500,
+                590416,
+                671333,
+                586625,
+                675000,
+                591124,
+                590874,
+                598000,
+                677000,
+                674999,
+                623000,
+                675208,
+                602625,
+                600500,
+                665625,
+                661250,
+                582124,
+                589374,
+                609999,
+                673416,
+                576874,
+                682958,
+                671874,
+                669625,
+                586500,
+                613625,
+                579041,
+                605666,
+                669666,
+                666749,
+                599750,
+                657125,
+                675250,
+                674000,
+                594708,
+                588333,
+                659999,
+                592708,
+                665416,
+                597416,
+                581750,
+                579999,
+                574000,
+                672375,
+                597208,
+                587041,
+                672833,
+                582624,
+                671249,
+                604000,
+                644250,
+                589374,
+                644374,
+                596166
+              ],
+              "canvasSize": [
+                753,
+                678
+              ],
+              "minInstances": 56,
+              "maxInstances": 60,
+              "stats": {
+                "count": 360,
+                "zero": 0,
+                "p50ms": 0.604624,
+                "p95ms": 0.937499,
+                "p99ms": 1.030958,
+                "meanMs": 0.65524
+              },
+              "groups": [
+                {
+                  "count": 120,
+                  "zero": 0,
+                  "p50ms": 0.59125,
+                  "p95ms": 0.680791,
+                  "p99ms": 0.700791,
+                  "meanMs": 0.61331
+                },
+                {
+                  "count": 120,
+                  "zero": 0,
+                  "p50ms": 0.680249,
+                  "p95ms": 0.989499,
+                  "p99ms": 1.097083,
+                  "meanMs": 0.72974
+                },
+                {
+                  "count": 120,
+                  "zero": 0,
+                  "p50ms": 0.600499,
+                  "p95ms": 0.676625,
+                  "p99ms": 0.683583,
+                  "meanMs": 0.62267
+                }
+              ]
+            }
+          ],
+          "errors": []
+        },
+        "390x844@3": {
+          "engine": "159.0.8154.110",
+          "project": "temple",
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 3,
+          "groups": 3,
+          "frames": 120,
+          "note": "GPU timing scope differs. WebGPU times the render pass. WebGL only times drawArraysInstanced. Includes browser timestamp rounding and scheduling. Never treat this as input latency, full frame time or a cross-API speed ranking.",
+          "results": [
+            {
+              "driver": "webgpu",
+              "actual": "webgpu",
+              "adapter": "metal-3",
+              "api": "timestamp-query",
+              "ns": [
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1966080,
+                458752,
+                524288,
+                524288,
+                655360,
+                589824,
+                851968,
+                1245184,
+                1441792,
+                1441792,
+                1441792,
+                1572864,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1835008,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                2031616,
+                1441792,
+                1441792,
+                1376256,
+                1441792,
+                1441792,
+                1441792,
+                1507328,
+                1441792,
+                1835008,
+                1441792,
+                1900544,
+                3145728,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1835008,
+                1441792,
+                1638400,
+                1835008,
+                1376256,
+                1507328,
+                1441792,
+                1376256,
+                1441792,
+                1441792,
+                1835008,
+                1703936,
+                1638400,
+                1441792,
+                1703936,
+                1703936,
+                1441792,
+                1441792,
+                1900544,
+                1441792,
+                1441792,
+                1441792,
+                1638400,
+                1441792,
+                1441792,
+                1703936,
+                1441792,
+                1376256,
+                1441792,
+                1376256,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1835008,
+                1572864,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1507328,
+                1900544,
+                1441792,
+                1441792,
+                1376256,
+                1835008,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                3211264,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1638400,
+                1376256,
+                1507328,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1376256,
+                1703936,
+                1441792,
+                1900544,
+                1441792,
+                1441792,
+                1441792,
+                1900544,
+                1441792,
+                1376256,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                3211264,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1376256,
+                1572864,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1638400,
+                1376256,
+                1441792,
+                1572864,
+                2162688,
+                1572864,
+                1769472,
+                1507328,
+                1441792,
+                1441792,
+                1441792,
+                1507328,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1376256,
+                1245184,
+                1441792,
+                1572864,
+                1507328,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1507328,
+                1507328,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1376256,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1507328,
+                1376256,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1376256,
+                1441792,
+                1376256,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1376256,
+                1441792,
+                1507328,
+                1376256,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1638400,
+                1441792,
+                1769472,
+                1441792,
+                1441792,
+                1376256,
+                1441792,
+                1638400,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1507328,
+                1572864,
+                1441792,
+                1441792,
+                1441792,
+                1966080,
+                1376256,
+                1572864,
+                1441792,
+                1441792,
+                1441792,
+                1835008,
+                1441792,
+                1900544,
+                1441792,
+                1441792,
+                1441792,
+                1376256,
+                1441792,
+                1376256,
+                1441792,
+                1441792,
+                1376256,
+                1572864,
+                1441792,
+                3211264,
+                1441792,
+                1441792,
+                1507328,
+                1441792,
+                1900544,
+                1507328,
+                1507328,
+                1441792,
+                1441792,
+                1376256,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1507328,
+                1441792,
+                1507328,
+                1572864,
+                1441792,
+                1441792,
+                1376256,
+                1441792,
+                1900544,
+                1376256,
+                1441792,
+                1441792,
+                1638400,
+                1376256,
+                1441792,
+                1376256,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1900544,
+                1376256,
+                1441792,
+                1441792,
+                1441792,
+                1507328,
+                1376256,
+                1507328,
+                1441792,
+                1507328,
+                1572864,
+                1441792,
+                1441792,
+                1441792,
+                1966080,
+                1572864,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1376256,
+                1441792,
+                1507328,
+                1441792,
+                1441792,
+                1441792,
+                1835008,
+                524288,
+                589824,
+                589824,
+                786432,
+                786432,
+                1441792,
+                1376256,
+                1441792,
+                1441792,
+                1703936,
+                1441792,
+                1441792,
+                1376256,
+                1376256,
+                1441792,
+                1703936,
+                1376256,
+                1441792,
+                1376256,
+                1376256,
+                1376256,
+                1441792,
+                1376256,
+                1441792,
+                1441792,
+                1376256,
+                1441792,
+                1376256,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1900544,
+                1376256,
+                1441792,
+                1376256,
+                1376256,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1441792,
+                1900544
+              ],
+              "canvasSize": [
+                1080,
+                1231
+              ],
+              "minInstances": 56,
+              "maxInstances": 60,
+              "stats": {
+                "count": 360,
+                "zero": 0,
+                "p50ms": 1.441792,
+                "p95ms": 1.900544,
+                "p99ms": 3.145728,
+                "meanMs": 1.47856
+              },
+              "groups": [
+                {
+                  "count": 120,
+                  "zero": 0,
+                  "p50ms": 1.441792,
+                  "p95ms": 1.900544,
+                  "p99ms": 3.145728,
+                  "meanMs": 1.48821
+                },
+                {
+                  "count": 120,
+                  "zero": 0,
+                  "p50ms": 1.441792,
+                  "p95ms": 1.769472,
+                  "p99ms": 2.162688,
+                  "meanMs": 1.49094
+                },
+                {
+                  "count": 120,
+                  "zero": 0,
+                  "p50ms": 1.441792,
+                  "p95ms": 1.900544,
+                  "p99ms": 1.96608,
+                  "meanMs": 1.45654
+                }
+              ]
+            },
+            {
+              "driver": "webgl2",
+              "actual": "webgl2",
+              "api": "EXT_disjoint_timer_query_webgl2",
+              "ns": [
+                1562791,
+                1721874,
+                1622125,
+                1570500,
+                1624000,
+                1627999,
+                1626999,
+                1746416,
+                1641291,
+                1578916,
+                1575416,
+                1623583,
+                1571125,
+                1616750,
+                2134083,
+                1638583,
+                1583333,
+                1636791,
+                1642875,
+                1695291,
+                682958,
+                1138499,
+                582750,
+                679375,
+                729874,
+                942375,
+                930749,
+                1575083,
+                1641375,
+                1627458,
+                1634499,
+                1663999,
+                1580833,
+                1631333,
+                1628374,
+                1721250,
+                1563000,
+                1625541,
+                1588458,
+                1694333,
+                1642083,
+                1690083,
+                1638500,
+                1626333,
+                1680499,
+                1622541,
+                1635833,
+                1682500,
+                1779041,
+                1689583,
+                1563750,
+                1676458,
+                1629250,
+                2799208,
+                1654124,
+                1652583,
+                1645125,
+                1601000,
+                1725499,
+                1586749,
+                1642499,
+                1721625,
+                1579750,
+                1702125,
+                1632875,
+                1738250,
+                1639499,
+                1574291,
+                1582583,
+                1741333,
+                1563083,
+                1569249,
+                1655999,
+                1573124,
+                2072208,
+                1650875,
+                1623791,
+                1702249,
+                1566624,
+                1626124,
+                1632625,
+                1571333,
+                1627541,
+                2333750,
+                1718249,
+                1644208,
+                2259250,
+                1567375,
+                1565499,
+                1568083,
+                1562458,
+                1564750,
+                1634791,
+                1620416,
+                1634000,
+                1660000,
+                1566499,
+                1566875,
+                1630750,
+                1626041,
+                1573625,
+                1565916,
+                1557958,
+                1636374,
+                1569499,
+                1628458,
+                1576416,
+                1561416,
+                1565708,
+                1628083,
+                1632458,
+                1620916,
+                1567750,
+                2976458,
+                1561000,
+                1566541,
+                1563166,
+                1559916,
+                1575625,
+                1580333,
+                1563833,
+                1569749,
+                1629666,
+                1591083,
+                2295000,
+                1549749,
+                1563875,
+                1577333,
+                1569291,
+                1702625,
+                1626041,
+                1565625,
+                1615833,
+                1621291,
+                1562541,
+                1637916,
+                1628250,
+                1722583,
+                1623124,
+                1628250,
+                1625124,
+                1772749,
+                1631750,
+                1568624,
+                2110500,
+                1700124,
+                2316750,
+                1769416,
+                1628250,
+                1754083,
+                1584249,
+                1568916,
+                1553750,
+                2649166,
+                1813874,
+                3113916,
+                835708,
+                717166,
+                1970041,
+                1676624,
+                1683583,
+                2261249,
+                1159749,
+                3268041,
+                3357500,
+                2229125,
+                2124833,
+                3298166,
+                3315458,
+                3211125,
+                2184458,
+                3360833,
+                2650749,
+                2102291,
+                2315249,
+                1031583,
+                853625,
+                1120083,
+                856874,
+                860708,
+                1454124,
+                2279500,
+                2576250,
+                2370583,
+                2141916,
+                2761833,
+                2806583,
+                2475124,
+                3180666,
+                2758583,
+                3871208,
+                1685958,
+                3391125,
+                2505958,
+                2749791,
+                2703583,
+                2770499,
+                2272333,
+                3145249,
+                2562041,
+                2830208,
+                2810166,
+                2561374,
+                3352000,
+                1692458,
+                1625500,
+                1628500,
+                1645625,
+                1630124,
+                1634083,
+                1622083,
+                2169083,
+                1352041,
+                1378916,
+                2225499,
+                1681749,
+                2175625,
+                1632416,
+                1548291,
+                1679125,
+                1581333,
+                1728041,
+                1579333,
+                1578374,
+                1632625,
+                1682916,
+                1575458,
+                1693000,
+                1561500,
+                1728916,
+                1559124,
+                1614749,
+                1621125,
+                1619999,
+                2063124,
+                1559249,
+                1563250,
+                1639124,
+                1575750,
+                1568000,
+                1602499,
+                1555625,
+                1571541,
+                1574750,
+                1555625,
+                1566125,
+                1579250,
+                1647541,
+                1557833,
+                1763208,
+                1566125,
+                1563124,
+                1586583,
+                1764874,
+                2067583,
+                1571125,
+                1574291,
+                1700083,
+                1564000,
+                1634583,
+                1639000,
+                1712666,
+                1571499,
+                1635666,
+                1624374,
+                1565125,
+                1620874,
+                1699374,
+                1573749,
+                1695291,
+                1624666,
+                1712791,
+                1660374,
+                1570250,
+                1617999,
+                1572583,
+                1568166,
+                1570749,
+                1561624,
+                1575958,
+                1573500,
+                1702500,
+                1564500,
+                1562624,
+                1623624,
+                1654041,
+                1554666,
+                1694833,
+                1622000,
+                1566124,
+                1549749,
+                1728749,
+                1621750,
+                3220250,
+                1622500,
+                1561625,
+                1624416,
+                1631624,
+                1618874,
+                1758500,
+                2051874,
+                1693041,
+                1557375,
+                1547833,
+                1616875,
+                1697583,
+                1623833,
+                1610916,
+                1578708,
+                1790166,
+                1565749,
+                1579875,
+                1562249,
+                1630000,
+                1559750,
+                1586625,
+                1565375,
+                1556125,
+                1563375,
+                1647166,
+                3374750,
+                1695708,
+                1566916,
+                1564999,
+                1617208,
+                1759750,
+                3009125,
+                7753499,
+                364624,
+                481375,
+                1105875,
+                825416,
+                543208,
+                1617750,
+                372999,
+                687416,
+                1054583,
+                1503750,
+                1299791,
+                1648416,
+                661875,
+                709750,
+                560874,
+                618624,
+                467125,
+                523791,
+                2044833,
+                2026000,
+                2263250,
+                2595291,
+                2535041,
+                3275208,
+                4289500,
+                2136999,
+                1873500,
+                913875,
+                766999,
+                772958,
+                970874,
+                936625
+              ],
+              "canvasSize": [
+                1080,
+                1231
+              ],
+              "minInstances": 56,
+              "maxInstances": 60,
+              "stats": {
+                "count": 360,
+                "zero": 0,
+                "p50ms": 1.6255,
+                "p95ms": 2.976458,
+                "p99ms": 3.391125,
+                "meanMs": 1.7383
+              },
+              "groups": [
+                {
+                  "count": 120,
+                  "zero": 0,
+                  "p50ms": 1.626124,
+                  "p95ms": 1.779041,
+                  "p99ms": 2.799208,
+                  "meanMs": 1.61587
+                },
+                {
+                  "count": 120,
+                  "zero": 0,
+                  "p50ms": 1.679125,
+                  "p95ms": 3.298166,
+                  "p99ms": 3.391125,
+                  "meanMs": 1.9626
+                },
+                {
+                  "count": 120,
+                  "zero": 0,
+                  "p50ms": 1.57925,
+                  "p95ms": 2.595291,
+                  "p99ms": 4.2895,
+                  "meanMs": 1.63642
+                }
+              ]
+            }
+          ],
+          "errors": []
+        }
+      }
+    }
+  }
+}

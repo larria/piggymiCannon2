@@ -1,0 +1,63 @@
+dialog.hunt-setup-dialog.setup-dialog{width:min(650px,calc(100vw - 24px));max-width:650px}
+.hunt-setup-header h2:focus{outline:none}
+.hunt-setup-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(184px,.68fr);gap:18px;align-items:stretch}
+.hunt-setup-labels,.hunt-seat{display:grid;grid-template-columns:minmax(0,1fr) minmax(62px,.55fr) minmax(68px,.61fr);align-items:center;gap:7px;padding-inline:8px}
+.hunt-setup-labels{color:var(--theme-muted);font-size:11px;line-height:1.3;padding-block:0 6px}
+.hunt-setup-labels>span:first-child{font-weight:700;color:var(--theme-ink)}
+.hunt-setup-roster{display:grid;gap:5px}
+.hunt-seat{background:var(--theme-soft);color:var(--theme-ink);border-radius:8px;min-height:50px;padding-block:4px}
+.hunt-seat-boss{background:color-mix(in srgb,#3b282b 82%,var(--theme-action));color:#fff2de}
+.hunt-seat-identity{display:flex;align-items:center;gap:8px;min-width:0}
+.hunt-seat-avatar{width:32px;height:32px;position:relative;flex:none}
+.hunt-seat-avatar>img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover}
+.hunt-seat-medal>.rank-medal{position:absolute;width:15px;height:17px;right:-4px;bottom:-2px}
+.hunt-seat-identity strong,.hunt-seat-identity small{display:block;line-height:1.2;white-space:nowrap}
+.hunt-seat-identity strong{font-size:13px}
+.hunt-seat-identity small{color:var(--theme-muted);font-size:10px;margin-top:2px}
+.hunt-seat-boss .hunt-seat-identity small,.hunt-seat-fixed{color:#f0cfab}
+.hunt-seat-fixed{text-align:center;font-size:12px;font-weight:650}
+.hunt-seat>.paper-select{width:100%;min-width:0}
+.hunt-seat .paper-select-trigger,.hunt-setup-timer .paper-select-trigger{font-size:12px;min-height:40px;padding-inline:7px;gap:4px;text-align:left}
+.hunt-setup-field{min-width:0;background:var(--theme-soft);color:var(--theme-ink);padding:12px;border-radius:10px;align-self:end}
+.hunt-setup-field canvas{display:block;width:100%;height:70px;border-radius:5px}
+.hunt-setup-field-name{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 8px;margin:8px 0 10px}
+.hunt-setup-field-name strong{font-size:15px}
+.hunt-setup-field-name span,.hunt-setup-field p{font-size:11px;color:var(--theme-muted)}
+.hunt-setup-timer{display:flex;justify-content:space-between;align-items:center;gap:5px}
+.hunt-setup-timer label{font-size:12px;white-space:nowrap}
+.hunt-setup-timer>.paper-select{width:96px}
+.hunt-setup-field p{line-height:1.5;margin:8px 0 0}
+.hunt-setup-footer{display:flex;justify-content:flex-end;gap:8px;margin-top:12px}
+.hunt-setup-footer>.button{min-height:44px;font-size:13px;white-space:nowrap;padding:6px 12px}
+#deploy-hunt{min-width:126px}
+@media(max-width:540px){
+ .hunt-setup-layout{grid-template-columns:minmax(0,1fr);gap:10px}
+ .hunt-setup-field{display:grid;grid-template-columns:80px minmax(0,1fr);align-items:center;gap:6px 9px;padding:9px}
+ .hunt-setup-field canvas{height:40px}
+ .hunt-setup-field-name{display:block;margin:0}
+ .hunt-setup-field-name span{display:block}
+ .hunt-setup-timer{grid-column:1/-1}
+ .hunt-setup-field p{grid-column:1/-1;margin:0}
+}
+@media(max-height:500px) and (orientation:landscape){
+ .hunt-setup-dialog.setup-dialog .dialog-shell{padding:8px 12px}
+ .hunt-setup-header{margin-bottom:6px}
+ .hunt-setup-layout{grid-template-columns:minmax(0,1.45fr) minmax(142px,1fr);gap:9px}
+ .hunt-setup-field{display:block;padding:8px}
+ .hunt-setup-field canvas{height:47px}
+ .hunt-setup-field-name{display:flex;margin:5px 0 6px}
+ .hunt-setup-field p{margin:5px 0 0}
+ .hunt-setup-labels,.hunt-seat{gap:4px;padding-inline:5px}
+ .hunt-seat{min-height:40px;padding-block:2px}
+ .hunt-setup-roster{gap:4px}
+ .hunt-seat-avatar{width:27px;height:27px}
+ .hunt-seat-identity{gap:6px}
+ .hunt-seat .paper-select-trigger,.hunt-setup-timer .paper-select-trigger{min-height:36px}
+ .hunt-setup-footer{margin-top:8px}
+ .hunt-setup-footer>.button{min-height:38px}
+}
+@media(max-height:360px) and (orientation:landscape){
+ .hunt-setup-field canvas{height:34px}
+ .hunt-setup-field-name{margin:4px 0}
+ .hunt-setup-field p{margin-top:4px}
+}

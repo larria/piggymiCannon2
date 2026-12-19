@@ -1,0 +1,170 @@
+/* Daily ink and accents on white paper. Team, health, item and vehicle colors
+   belong to the game state and are not derived from the daily palette. */
+:root, :root[data-daily-theme=oat]{--theme-wash:#ece9d9;--theme-border:#d2cdb8;--theme-ink:#303a32;--theme-muted:#526052;--theme-action:#3e5747;--theme-hover:#4c6856}
+:root[data-daily-theme=peach]{--theme-wash:#f4e1d4;--theme-border:#dfbfac;--theme-ink:#402f2a;--theme-muted:#665046;--theme-action:#824d3f;--theme-hover:#925b4c}
+:root[data-daily-theme=moss]{--theme-wash:#e6edd8;--theme-border:#c5d3b1;--theme-ink:#2c3a29;--theme-muted:#4a5c43;--theme-action:#415e38;--theme-hover:#4f6b45}
+:root[data-daily-theme=tide]{--theme-wash:#dfeef0;--theme-border:#b6d1d6;--theme-ink:#283d44;--theme-muted:#48606a;--theme-action:#315e69;--theme-hover:#416c79}
+:root[data-daily-theme=iris]{--theme-wash:#ebe3f4;--theme-border:#d4c4e0;--theme-ink:#392d49;--theme-muted:#5c4e6b;--theme-action:#5b4779;--theme-hover:#6b5686}
+:root[data-daily-theme=rose]{--theme-wash:#f3e1e7;--theme-border:#dfc0cc;--theme-ink:#452d39;--theme-muted:#674c58;--theme-action:#75455b;--theme-hover:#86536a}
+:root[data-daily-theme=sand]{--theme-wash:#f0e5c9;--theme-border:#decca3;--theme-ink:#423520;--theme-muted:#64553a;--theme-action:#735529;--theme-hover:#806235}
+:root{
+ --theme-paper:#fff;--theme-on-action:#fff;
+ --theme-soft:color-mix(in srgb,var(--theme-wash) 48%,white);
+ --theme-edge:color-mix(in srgb,var(--theme-action) 62%,white);
+ --theme-shadow:color-mix(in srgb,var(--theme-ink) 12%,transparent);
+ --ink:var(--theme-ink);--muted:var(--theme-muted);--green:var(--theme-action);--border:var(--theme-border);--paper:var(--theme-paper);
+ --scroll-track:var(--theme-soft);--scroll-thumb:var(--theme-muted);--scroll-thumb-hover:var(--theme-action);
+ background:var(--theme-paper);color:var(--theme-ink);
+}
+body,.combat-mode,.combat-mode .combat-column{background:var(--theme-paper);color:var(--theme-ink)}
+::selection{background:var(--theme-action);color:var(--theme-on-action)}
+:where(button,a,input,select,[tabindex]):focus-visible{outline-color:var(--theme-action)}
+:where(input,textarea){accent-color:var(--theme-action);caret-color:var(--theme-action)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,
+.dashboard button:focus-visible,.minimap-panel button:focus-visible,.paper-select-trigger:focus-visible,
+.quick-items button:focus-visible,.snapshot-copy:focus-visible,.choice-card input:focus-visible+span,
+.weather-choice>input:focus-visible+span{outline-color:var(--theme-action)}
+:is(.lobby-welcome,dialog,.paper-select-menu,.paper-select-trigger,.opening-seat,.overlay-card){
+ background:var(--theme-paper);border-color:var(--theme-border);color:var(--theme-ink);
+}
+.site-header,.lobby-welcome h1,.dialog-shell :is(h2,h3),.opening-card h1{color:var(--theme-ink)}
+:is(.brand-type small,.nav-link,.local-badge,.icon-button,.eyebrow,.lobby-welcome p,.lobby-hint,
+.battle-caption button,.page-footer,.page-footer .version-button,.page-footer .footer-pig,.lobby-actions .replay-library-button){
+ color:var(--theme-muted);
+}
+.nav-link.active,.nav-link:hover,.icon-button:hover,.battle-caption button:hover,.page-footer .version-button:hover{color:var(--theme-ink)}
+.icon-button:hover,.page-footer .version-button:hover,.button-outline:hover{background:var(--theme-wash);border-color:var(--theme-border)}
+.brand-mark,.nav-link.active:after,.tiny-line,.site-header .status-dot{background:var(--theme-action)}
+.brand-mark{color:var(--theme-on-action)}
+.button-outline,.page-footer .version-button{border-color:var(--theme-border);color:var(--theme-action)}
+.button-dark,.dialog-primary.button-dark,.pwa-update button{background:var(--theme-action);color:var(--theme-on-action)}
+.button-dark:hover,.dialog-primary.button-dark:hover,.pwa-update button:hover{background:var(--theme-hover);color:var(--theme-on-action)}
+.text-button{color:var(--theme-muted)}
+.text-button:hover{color:var(--theme-action)}
+
+dialog{box-shadow:0 25px 100px color-mix(in srgb,var(--theme-ink) 25%,transparent)}
+dialog::backdrop{background:color-mix(in srgb,var(--theme-ink) 40%,transparent)}
+.dialog-shell :is(.dialog-intro,.form-label,.guide-grid p,.guide-small p,.settings-row p,.slot-list-head,.slot-name small,
+.slot-summary,.slot-setting,.slot-setting small,.vehicle-preview p,.vehicle-preview>div:first-child>span,.vehicle-stats,
+.vehicle-atlas small,.vehicle-atlas p,.shell-gallery small,.atlas-footer,.install-steps,.update-notes,.replay-tools small,
+.replay-entry small,.replay-entry span,.replay-empty,.rank-rules,.profile-label,.rank-profile p,.rank-ladder small,
+.profile-numbers>span,.achievement-heading>span,.achievement p,.achievement small,.rank-settlement small,.battle-log li,.battle-log li>span),
+#volume-percent{color:var(--theme-muted)}
+.dialog-shell :is(.settings-row strong,.vehicle-card strong,.vehicle-preview strong,.vehicle-stats b,.vehicle-atlas strong,
+.shell-gallery strong,.install-art strong,.replay-entry strong,.rank-ladder strong,.profile-numbers b,.rank-settlement strong,
+.achievement:not(.unlocked) strong){color:var(--theme-ink)}
+.guide-callout,.install-art,.shell-gallery article,.vehicle-atlas article,.rank-profile,.replay-entry{
+ background:var(--theme-soft);border-color:var(--theme-border);
+}
+.guide-callout strong,.dialog-shell :is(.guide-callout>.icon,.guide-number,.vehicle-atlas-link,.atlas-footer a,
+.random-map-choice .icon,.vehicle-card.random>.icon),.update-notes li::marker{color:var(--theme-action)}
+.guide-callout p,.dialog-shell .settings-note :is(p,.icon){color:var(--theme-muted)}
+.dialog-shell :is(.slot-settings,.settings-note,.profile-numbers,.rank-settlements,.rank-rules,.battle-log li){border-color:var(--theme-border)}
+.toggle{background:var(--theme-edge);box-shadow:inset 0 0 0 1px var(--theme-edge)}
+.toggle.on{background:var(--theme-action);box-shadow:none}
+.toggle>span{background:var(--theme-paper);box-shadow:0 1px 3px var(--theme-shadow)}
+input[type=range]::-webkit-slider-thumb{background:var(--theme-paper);border-color:var(--theme-action)}
+input[type=range]::-moz-range-thumb{background:var(--theme-paper);border-color:var(--theme-action)}
+.snapshot-copy,.snapshot-copy:hover,.snapshot-copy:focus-visible{color:var(--theme-action)}
+.snapshot-copy-status{background:var(--theme-wash);color:var(--theme-ink)}
+:where(.combat-mode) .replay-controls,.replay-controls{background:var(--theme-soft);border-color:var(--theme-border);color:var(--theme-ink)}
+.replay-controls #replay-time{color:var(--theme-muted)}
+.replay-controls button{background:var(--theme-paper);border-color:var(--theme-border);color:var(--theme-action)}
+.replay-controls button:not(:disabled):hover{background:var(--theme-wash)}
+
+.paper-select-option,.paper-select-trigger>svg,.paper-select-group{color:var(--theme-muted)}
+.paper-select-option>svg{color:var(--select-accent,var(--theme-action))}
+.paper-select-trigger:hover:not(:disabled),.paper-select-trigger[aria-expanded=true],.paper-select-option[aria-selected=true],.paper-select-option.active-option{
+ background:var(--theme-wash);color:var(--theme-ink);border-color:var(--theme-edge);
+}
+.paper-select-menu{box-shadow:0 12px 28px var(--theme-shadow),0 2px 5px var(--theme-shadow)}
+.paper-select-menu::-webkit-scrollbar-thumb{background:var(--scroll-thumb);border-color:var(--theme-paper)}
+.paper-select-menu::-webkit-scrollbar-thumb:hover{background:var(--scroll-thumb-hover)}
+select,.slot-row select,.setup-dialog .slot-row>.paper-select{color:var(--theme-ink)}
+select,.slot-row select{background:var(--theme-paper);border-color:var(--theme-border)}
+.slot-flag select,.setup-dialog .slot-flag>.paper-select{color:var(--flag-ink)}
+.slot-row{border-color:var(--theme-border)}
+.slot-row.empty-slot,.vehicle-owner-tabs,.profile-tabs button{background:var(--theme-soft);border-color:var(--theme-border)}
+.slot-row .slot-enabled:not(.on),.vehicle-owner-tabs button,.profile-tabs button{color:var(--theme-muted)}
+.slot-row .slot-enabled{background:var(--theme-paper);border-color:var(--theme-border)}
+.slot-row .slot-enabled.on{border-color:var(--flag-ink)}
+.vehicle-owner-tabs .selected{background:var(--theme-paper);color:var(--theme-action);box-shadow:0 1px 4px var(--theme-shadow)}
+.setup-dialog :is(.vehicle-card,.vehicle-preview,.map-card,.map-choice>span){background:var(--theme-paper);border-color:var(--theme-border)}
+.setup-dialog .vehicle-card small,.setup-dialog .map-choice small{color:var(--theme-muted)}
+.setup-dialog .map-choice strong{color:var(--theme-ink)}
+.setup-dialog .vehicle-card.hidden-model[aria-disabled=true]{background:var(--theme-soft)}
+.setup-dialog .vehicle-card:not([aria-disabled=true]):hover,.setup-dialog .vehicle-card.selected,
+.setup-dialog .map-card:has(input:checked),.setup-dialog .map-choice input:checked+span,
+.profile-tabs button.selected,.rank-ladder .current,.achievement-equip.equipped{
+ background:var(--theme-wash);border-color:var(--theme-edge);color:var(--theme-ink);box-shadow:none;
+}
+.shell-atlas-button,.achievement:not(.unlocked),.achievement:not(.unlocked) .achievement-symbol,.achievement-equip{
+ background:var(--theme-soft);border-color:var(--theme-border);color:var(--theme-action);
+}
+.achievement-check .icon{color:var(--theme-action)}
+.rank-progress{background:var(--theme-wash)}
+.rank-progress>span{background:var(--theme-action)}
+.result-overlay .result.result-battle,.result-footer{background:var(--theme-paper);border-color:var(--theme-border)}
+.result-overlay .result.result-battle{box-shadow:0 8px 24px var(--theme-shadow)}
+.result-player,.result-overview{background:var(--theme-soft);border-color:var(--theme-border)}
+.result-player.winner{background:var(--theme-wash);border-color:var(--theme-edge)}
+.result-battle :is(.result-kicker,.result-tactics,.result-identity strong>small,.result-identity>span,.result-player-metrics>span,
+.result-rating>span,.result-rating>small,.result-rating .neutral,.result-overview>span){color:var(--theme-muted)}
+.result-battle :is(.result-player-metrics b,.result-overview b){color:var(--theme-ink)}
+.result-player-metrics,.result-overview>span+span{border-color:var(--theme-border)}
+
+#opening-loading{background:var(--theme-paper);color:var(--theme-ink)}
+.opening-greeting,.opening-actions button,.pwa-update,.update-download{background:var(--theme-paper);border-color:var(--theme-border);color:var(--theme-ink)}
+.opening-seat:focus-visible{outline-color:var(--theme-action)}
+.opening-actions button:hover,#repair-progress{background:var(--theme-soft);border-color:var(--theme-border)}
+.material-progress-fill{background:var(--theme-action)}
+.material-progress-track{background:var(--theme-wash);border-color:var(--theme-border)}
+.material-progress :is(.material-progress-heading,.material-progress-status,.material-progress-value),
+.opening-card :is(.opening-brand,.opening-note,.opening-note small){color:var(--theme-muted)}
+.toast,.battle-live-message{background:var(--theme-action);color:var(--theme-on-action)}
+.battle-live-message .caption-dot{background:currentColor;opacity:.75}
+
+.combat-mode .compact-dashboard{
+ background:color-mix(in srgb,var(--theme-paper) 86%,var(--actor-paper,var(--theme-wash)));color:var(--theme-ink);
+}
+.combat-mode .compact-dashboard :is(.meter-label,.meter-value,.dashboard-note,.angle-instrument-name,#angle-limits,.angle-nudge small,
+.angle-caption,.angle-caption button,.wait-readout,.dash-actions>span,.dash-toolbar .weapon-switcher small,.dash-toolbar .weapon-switcher em,
+.quick-items small),.compact-dashboard .weapon-switcher button::after{color:var(--theme-muted)}
+.compact-dashboard .angle-readout.relative,.compact-dashboard .wait-readout strong,.dash-toolbar .weapon-switcher strong{color:var(--theme-ink)}
+.compact-dashboard .wait-readout{border-color:var(--theme-border)}
+.combat-mode .compact-dashboard :is(.angle-nudge,.dash-utility button,.weapon-switcher button:not(.selected),.quick-items button:not(.selected)){
+ background:var(--theme-paper);border-color:var(--theme-border);color:var(--theme-action);
+}
+.combat-mode .compact-dashboard :is(.angle-nudge:not(:disabled):hover,.angle-nudge.is-held,.dash-utility button:enabled:hover,
+.weapon-switcher button.selected,.quick-items button.selected){
+ background:var(--theme-wash);border-color:var(--theme-edge);color:var(--theme-ink);box-shadow:none;
+}
+.combat-mode .compact-dashboard #skip-button.holding{background:var(--actor-paper);color:var(--actor-color)}
+.compact-dashboard #face-button,.control-deck.can-prepare-aim .angle-nudges{background:var(--theme-soft);border-color:var(--theme-border)}
+.meter-track{border-color:var(--theme-border);background:repeating-linear-gradient(90deg,var(--theme-soft) 0 9.7%,var(--meter-tick,var(--theme-border)) 9.7% 10%)}
+:is(.energy-meter,.force-meter) .meter-track{--meter-tick:color-mix(in srgb,var(--theme-border) 35%,var(--theme-soft))}
+.power-marker path:first-child{fill:var(--theme-wash);stroke:var(--theme-action)}
+.power-marker path:last-child{stroke:var(--theme-action)}
+.stage-button,.minimap-header button,.map-chip,.map-code,.timer:not(.urgent){color:var(--theme-action)}
+.map-code{border-color:var(--theme-border)}
+.wind-center{background:var(--theme-action)}
+.control-hint{background:var(--theme-paper);border-color:var(--theme-border);color:var(--theme-ink)}
+.control-hint span,.overlay-card p{color:var(--theme-muted)}
+.overlay-symbol,.portrait-art,.portrait-saying,.portrait-saying::before{background:var(--theme-wash);border-color:var(--theme-border);color:var(--theme-action)}
+.portrait-saying{color:var(--theme-ink)}
+.arsenal,.combat-mode.drawer-open .arsenal{background:var(--theme-paper);border-color:var(--theme-border)}
+.arsenal :is(.arsenal-symbol,.arsenal-tabs,.weapon-detail,.arsenal-bottom,.item-tile.unavailable,.item-tile.empty-item){
+ background:var(--theme-soft);border-color:var(--theme-border);
+}
+.arsenal :is(.arsenal-symbol,.arsenal-tabs button,.tile-name,.ammo-count,.item-cost,.item-hint,.weapon-tag,
+.detail-title,.weapon-detail>p,.weapon-metrics,.weapon-metrics strong,.arsenal-bottom strong,.arsenal-bottom p){color:var(--theme-muted)}
+.arsenal .inventory-tile{border-color:var(--theme-border)}
+.arsenal .arsenal-tabs button.selected{background:var(--theme-paper);color:var(--theme-action)}
+.arsenal .inventory-tile:enabled:hover,.arsenal .inventory-tile.selected{background:var(--theme-wash);border-color:var(--theme-edge);box-shadow:none}
+.quick-items button.empty-item,.arsenal .item-tile.empty-item .weapon-icon{color:var(--theme-muted)}
+.combat-mode .compact-dashboard .quick-items button.pending-shot-item,.arsenal .inventory-tile.pending-shot-item{
+ background:var(--theme-wash);color:var(--theme-action);
+}
+.queued-item-chip{border-color:var(--theme-edge)}
+.queued-item-chip,.arsenal .item-tile .weapon-icon{background:var(--theme-soft);border-color:var(--theme-border)}
+.quick-items button .item-icon,.item-tile .weapon-icon .item-icon{color:var(--theme-action)}

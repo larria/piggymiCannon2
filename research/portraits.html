@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <title>原画细看 · 演习场</title>
+    <link rel="icon" href="/portraits/opening-mimi.webp" />
+    <link rel="stylesheet" href="./portraits.css" />
+  </head>
+  <body>
+    <header>
+      <div class="title">
+        <a href="./compare.html?project=game" id="back" aria-label="返回动效对照" title="返回动效对照">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7" /></svg>
+        </a>
+        <h1>原画细看</h1>
+      </div>
+      <nav aria-label="选择角色">
+        <button data-id="mimi"><img alt="" src="/portraits/opening-mimi.webp" />咪猪头</button>
+        <button data-id="dad"><img alt="" src="/portraits/opening-dad.webp" />大猪头</button>
+        <button data-id="fox"><img alt="" src="/portraits/opening-fox.webp" />咪外婆</button>
+        <button data-id="fish"><img alt="" src="/portraits/opening-fish.webp" />小黄鱼</button>
+      </nav>
+      <a id="studio" href="./compare.html?project=game">
+        <svg aria-hidden="true" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="4" />
+          <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" /></svg
+        >转动与追光
+      </a>
+    </header>
+    <main>
+      <section id="pictures" aria-label="原头像与立体名片" aria-busy="true">
+        <figure>
+          <figcaption>
+            <h2>原头像</h2>
+            <a target="_blank" rel="noopener" title="单独查看原头像">
+              <span></span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11" /></svg>
+            </a>
+          </figcaption>
+          <button class="frame" type="button" aria-label="放大原头像" disabled></button>
+        </figure>
+        <figure>
+          <figcaption>
+            <h2>立体名片</h2>
+            <a target="_blank" rel="noopener" title="单独查看立体名片">
+              <span></span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11" /></svg>
+            </a>
+          </figcaption>
+          <button class="frame" type="button" aria-label="放大立体名片" disabled></button>
+        </figure>
+      </section>
+      <div id="message" role="status">
+        <p>正在载入两张原尺寸图片…</p>
+        <button id="retry" hidden>重新载入</button>
+      </div>
+    </main>
+    <footer>
+      <div id="crops" role="group" aria-label="同步放大细节">
+        <button data-spot="all">全貌</button>
+        <button data-spot="eyes"></button>
+        <button data-spot="head"></button>
+        <button data-spot="pose"></button>
+        <button data-spot="trim"></button>
+      </div>
+      <p id="note" aria-live="polite"></p>
+    </footer>
+    <noscript>请开启 JavaScript 查看原画与立体形象。</noscript>
+    <script type="module" src="./portraits.js"></script>
+  </body>
+</html>
